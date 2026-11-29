@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-01",
+  "valid_until": "2027-04-30",
+  "notice": "餐饮为按人次估算的教学样例，不锁定餐厅，不含酒水、加餐和景区内溢价。早餐默认由酒店包含，若酒店不含早则另行计算。",
+  "meals_per_day": {
+    "lunch": 1,
+    "dinner": 1,
+    "breakfast": 0
+  },
+  "tiers": [
+    {
+      "id": "simple",
+      "label": "简单实惠",
+      "description": "面食、快餐或普通家常菜",
+      "lunch": 45,
+      "dinner": 60,
+      "breakfast": 20,
+      "unit": "per_person_per_meal",
+      "charge": "per_meal",
+      "verification": "estimated",
+      "source_id": "src_dining_sample"
+    },
+    {
+      "id": "standard",
+      "label": "本地风味",
+      "description": "普通餐馆、少量海鲜与本地菜",
+      "lunch": 65,
+      "dinner": 95,
+      "breakfast": 25,
+      "unit": "per_person_per_meal",
+      "charge": "per_meal",
+      "verification": "estimated",
+      "source_id": "src_dining_sample"
+    },
+    {
+      "id": "comfort",
+      "label": "品质体验",
+      "description": "评价较好的餐厅，含海鲜正餐",
+      "lunch": 100,
+      "dinner": 150,
+      "breakfast": 35,
+      "unit": "per_person_per_meal",
+      "charge": "per_meal",
+      "verification": "estimated",
+      "source_id": "src_dining_sample"
+    }
+  ]
+}

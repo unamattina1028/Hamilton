@@ -1,0 +1,1806 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-01",
+  "valid_until": "2027-04-30",
+  "notice": "住宿为 36 个教学样例，覆盖大连市 10 个行政区（中山、西岗、沙河口、甘井子、旅顺口、金州、普兰店、瓦房店、庄河、长海），每个行政区至少 3 家。边远区县住宿到市区景点交通时间较长，系统会按实际约束判断是否可行；设施图片为课程示意图，评价为虚拟教学评价，均不代表真实酒店。",
+  "hotels": [
+    {
+      "id": "hotel_economy",
+      "name": "中山广场经济型酒店（样例）",
+      "level": "economy",
+      "area": "中山广场",
+      "node_id": "hotel_economy",
+      "price": {
+        "amount": 260,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "level_label": "经济型",
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "行李寄存",
+        "24 小时前台"
+      ],
+      "rating": 4.2,
+      "review_count": 86,
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "中山广场地铁站步行约 6 分钟",
+      "description": "交通方便、价格友好的市区经济型住宿，适合预算优先的短途行程。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.3,
+          "text": "位置方便，房间不大但干净，前台响应很快。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.1,
+          "text": "价格合适，晚上比较安静，早餐选择不算多。"
+        }
+      ],
+      "district": "中山区"
+    },
+    {
+      "id": "hotel_comfort",
+      "name": "星海广场舒适型酒店（样例）",
+      "level": "comfort",
+      "area": "星海广场",
+      "node_id": "hotel_comfort",
+      "price": {
+        "amount": 450,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "海景房、加床与周末溢价未计入"
+      ],
+      "level_label": "舒适型",
+      "facilities": [
+        "早餐",
+        "健身房",
+        "餐厅",
+        "停车场"
+      ],
+      "rating": 4.6,
+      "review_count": 142,
+      "image_keys": [
+        "room",
+        "lobby",
+        "gym"
+      ],
+      "location_note": "星海广场步行约 12 分钟",
+      "description": "靠近星海广场的舒适型酒店，适合看海和城市漫步。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "床品舒服，早餐种类够用，去星海广场很方便。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "房间整洁，前台帮忙寄存行李，整体体验稳定。"
+        }
+      ],
+      "district": "沙河口区"
+    },
+    {
+      "id": "hotel_family",
+      "name": "东港亲子酒店（样例）",
+      "level": "family",
+      "area": "东港",
+      "node_id": "hotel_family",
+      "price": {
+        "amount": 620,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 3,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "亲子房型、儿童早餐与加床政策需确认"
+      ],
+      "level_label": "亲子型",
+      "facilities": [
+        "亲子房",
+        "儿童早餐",
+        "洗衣房",
+        "餐厅"
+      ],
+      "rating": 4.7,
+      "review_count": 203,
+      "image_keys": [
+        "family",
+        "pool",
+        "restaurant"
+      ],
+      "location_note": "东港音乐喷泉广场步行约 8 分钟",
+      "description": "面向家庭出行的亲子酒店，房间活动空间和儿童设施更充足。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.8,
+          "text": "带孩子住很合适，房间活动空间够，早餐有儿童选择。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.6,
+          "text": "洗衣房很实用，离东港散步很近，晚上不吵。"
+        }
+      ],
+      "district": "中山区"
+    },
+    {
+      "id": "hotel_business",
+      "name": "青泥洼桥商务酒店（样例）",
+      "level": "business",
+      "area": "青泥洼桥",
+      "node_id": "hotel_business",
+      "price": {
+        "amount": 380,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "商务房型、早餐与取消政策需确认"
+      ],
+      "level_label": "商务型",
+      "facilities": [
+        "会议室",
+        "商务中心",
+        "健身房",
+        "早餐"
+      ],
+      "rating": 4.4,
+      "review_count": 77,
+      "image_keys": [
+        "room",
+        "meeting",
+        "gym"
+      ],
+      "location_note": "青泥洼桥商圈步行约 5 分钟",
+      "description": "位于青泥洼桥商圈的商务酒店，适合需要办公和会议的行程。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.5,
+          "text": "临时出差住一晚，桌子够大，会议室和打印都方便。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.3,
+          "text": "交通方便，早餐偏简单，房间隔音还可以。"
+        }
+      ],
+      "district": "中山区"
+    },
+    {
+      "id": "hotel_xianlu",
+      "name": "西安路经济酒店（样例）",
+      "level": "economy",
+      "area": "西安路",
+      "node_id": "hotel_xianlu",
+      "price": {
+        "amount": 230,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "低价房数量有限，房态与加床费需确认"
+      ],
+      "level_label": "经济型",
+      "facilities": [
+        "免费 Wi-Fi",
+        "自助洗衣",
+        "24 小时前台"
+      ],
+      "rating": 4.1,
+      "review_count": 65,
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "西安路商圈步行约 4 分钟",
+      "description": "西安路商圈的紧凑型经济酒店，餐饮和购物方便。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.3,
+          "text": "位置方便，房间不大但干净，前台响应很快。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.1,
+          "text": "价格合适，晚上比较安静，早餐选择不算多。"
+        }
+      ],
+      "district": "沙河口区"
+    },
+    {
+      "id": "hotel_seaview",
+      "name": "星海广场海景酒店（样例）",
+      "level": "seaview",
+      "area": "星海广场",
+      "node_id": "hotel_seaview",
+      "price": {
+        "amount": 780,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "正面海景房数量有限，周末价格可能上浮"
+      ],
+      "level_label": "海景型",
+      "facilities": [
+        "海景房",
+        "大堂吧",
+        "健身房",
+        "停车场"
+      ],
+      "rating": 4.8,
+      "review_count": 188,
+      "image_keys": [
+        "seaview",
+        "room",
+        "pool"
+      ],
+      "location_note": "星海广场步行约 6 分钟",
+      "description": "以海景房为卖点的舒适住宿，适合把海边散步放在首位的行程。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.9,
+          "text": "窗外能看到海，傍晚景色很好，房间隔音不错。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.7,
+          "text": "为了海景选的，步行去广场很近，停车也方便。"
+        }
+      ],
+      "district": "沙河口区"
+    },
+    {
+      "id": "hotel_laohutan",
+      "name": "老虎滩度假酒店（样例）",
+      "level": "resort",
+      "area": "老虎滩",
+      "node_id": "hotel_laohutan",
+      "price": {
+        "amount": 560,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "度假房型、停车与早餐形式需确认"
+      ],
+      "level_label": "度假型",
+      "facilities": [
+        "海景房",
+        "餐厅",
+        "停车场",
+        "健身房"
+      ],
+      "rating": 4.6,
+      "review_count": 96,
+      "image_keys": [
+        "seaview",
+        "pool",
+        "restaurant"
+      ],
+      "location_note": "老虎滩海洋公园步行约 10 分钟",
+      "description": "靠近老虎滩的度假型住宿，适合把海洋公园放在上午的行程。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "度假氛围不错，泳池和餐厅都方便，适合慢住。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "离海边近，房间空间大，周末价格会高一些。"
+        }
+      ],
+      "district": "中山区"
+    },
+    {
+      "id": "hotel_north",
+      "name": "大连北站便捷酒店（样例）",
+      "level": "transit",
+      "area": "大连北站",
+      "node_id": "hotel_north",
+      "price": {
+        "amount": 300,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "临近车站，可能有列车噪音；房态需确认"
+      ],
+      "level_label": "交通便捷",
+      "facilities": [
+        "24 小时前台",
+        "行李寄存",
+        "早餐",
+        "停车场"
+      ],
+      "rating": 4.3,
+      "review_count": 121,
+      "image_keys": [
+        "room",
+        "lobby",
+        "meeting"
+      ],
+      "location_note": "大连北站步行约 8 分钟",
+      "description": "靠近大连北站的便捷住宿，适合晚到或早班车的行程。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.4,
+          "text": "赶车方便，前台办理快，晚上比想象中安静。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.2,
+          "text": "适合过渡一晚，房间不大，行李寄存很省心。"
+        }
+      ],
+      "district": "甘井子区"
+    },
+    {
+      "id": "hotel_airport",
+      "name": "机场空港酒店（样例）",
+      "level": "transit",
+      "area": "周水子机场",
+      "node_id": "hotel_airport",
+      "price": {
+        "amount": 340,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "接送机服务、隔音与房态需确认"
+      ],
+      "level_label": "交通便捷",
+      "facilities": [
+        "接送机",
+        "早餐",
+        "隔音房",
+        "行李寄存"
+      ],
+      "rating": 4.4,
+      "review_count": 134,
+      "image_keys": [
+        "room",
+        "lobby",
+        "meeting"
+      ],
+      "location_note": "周水子机场车程约 5 分钟",
+      "description": "靠近机场的过渡型住宿，适合航班到达较晚的行程。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.4,
+          "text": "赶车方便，前台办理快，晚上比想象中安静。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.2,
+          "text": "适合过渡一晚，房间不大，行李寄存很省心。"
+        }
+      ],
+      "district": "甘井子区"
+    },
+    {
+      "id": "hotel_fujiazhuang",
+      "name": "付家庄海滨度假酒店（样例）",
+      "level": "resort",
+      "area": "付家庄",
+      "node_id": "hotel_fujiazhuang",
+      "price": {
+        "amount": 520,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "海滨房型、旺季溢价与接驳服务需确认"
+      ],
+      "level_label": "度假型",
+      "facilities": [
+        "海景房",
+        "餐厅",
+        "停车场",
+        "亲子设施"
+      ],
+      "rating": 4.5,
+      "review_count": 108,
+      "image_keys": [
+        "seaview",
+        "family",
+        "restaurant"
+      ],
+      "location_note": "付家庄海滨步行约 7 分钟",
+      "description": "靠近付家庄海滨的度假住宿，环境相对安静。",
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "度假氛围不错，泳池和餐厅都方便，适合慢住。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "离海边近，房间空间大，周末价格会高一些。"
+        }
+      ],
+      "district": "西岗区"
+    },
+    {
+      "id": "hotel_zhongshan_boutique",
+      "name": "中山广场精品酒店（样例）",
+      "level": "boutique",
+      "level_label": "精品型",
+      "area": "中山广场",
+      "node_id": "hotel_zhongshan_boutique",
+      "price": {
+        "amount": 520,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "设计客房",
+        "咖啡吧",
+        "早餐",
+        "洗衣房"
+      ],
+      "rating": 4.6,
+      "review_count": 73,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "公共区域有设计感，咖啡吧适合休息，房间偏紧凑。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "位置好，早餐精致，前台推荐的周边餐厅不错。"
+        }
+      ],
+      "image_keys": [
+        "lobby",
+        "room",
+        "restaurant"
+      ],
+      "location_note": "中山广场步行约 3 分钟",
+      "description": "位于中山广场的精品型住宿，公共区域有设计感，适合城市漫步。",
+      "district": "中山区"
+    },
+    {
+      "id": "hotel_xinghai_family",
+      "name": "星海广场亲子公寓（样例）",
+      "level": "family",
+      "level_label": "亲子公寓",
+      "area": "星海广场",
+      "node_id": "hotel_xinghai_family",
+      "price": {
+        "amount": 600,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 4,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "亲子房",
+        "厨房",
+        "洗衣机",
+        "儿童早餐"
+      ],
+      "rating": 4.7,
+      "review_count": 156,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.8,
+          "text": "有厨房和洗衣机，适合家庭多住几晚，孩子活动空间够。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.6,
+          "text": "自己做饭很方便，离星海广场近，房态需要提前确认。"
+        }
+      ],
+      "image_keys": [
+        "family",
+        "room",
+        "seaview"
+      ],
+      "location_note": "星海广场步行约 10 分钟",
+      "description": "带厨房和洗衣机的亲子公寓，适合家庭多住几晚。",
+      "district": "沙河口区"
+    },
+    {
+      "id": "hotel_heishijiao",
+      "name": "黑石礁高校区酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "area": "黑石礁",
+      "node_id": "hotel_heishijiao",
+      "price": {
+        "amount": 280,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "自习区",
+        "洗衣房"
+      ],
+      "rating": 4.2,
+      "review_count": 91,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.3,
+          "text": "位置方便，房间不大但干净，前台响应很快。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.1,
+          "text": "价格合适，晚上比较安静，早餐选择不算多。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "黑石礁地铁站步行约 7 分钟",
+      "description": "靠近高校与地铁站的经济型住宿，价格友好。",
+      "district": "沙河口区"
+    },
+    {
+      "id": "hotel_gaoxin",
+      "name": "高新园区科技酒店（样例）",
+      "level": "business",
+      "level_label": "商务型",
+      "area": "高新园区",
+      "node_id": "hotel_gaoxin",
+      "price": {
+        "amount": 360,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "会议室",
+        "健身房",
+        "早餐",
+        "停车场"
+      ],
+      "rating": 4.4,
+      "review_count": 68,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.5,
+          "text": "临时出差住一晚，桌子够大，会议室和打印都方便。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.3,
+          "text": "交通方便，早餐偏简单，房间隔音还可以。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "meeting",
+        "gym"
+      ],
+      "location_note": "高新园区地铁站步行约 9 分钟",
+      "description": "面向商务与科技园区的酒店，会议室和停车方便。",
+      "district": "甘井子区"
+    },
+    {
+      "id": "hotel_donggang_apartment",
+      "name": "东港海景公寓（样例）",
+      "level": "apartment",
+      "level_label": "海景公寓",
+      "area": "东港",
+      "node_id": "hotel_donggang_apartment",
+      "price": {
+        "amount": 680,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 4,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "海景房",
+        "厨房",
+        "洗衣机",
+        "亲子设施"
+      ],
+      "rating": 4.7,
+      "review_count": 112,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "落地窗看海很舒服，厨房和洗衣机对家庭很实用。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "东港夜景方便，房间安静，停车位需要提前问。"
+        }
+      ],
+      "image_keys": [
+        "seaview",
+        "family",
+        "room"
+      ],
+      "location_note": "东港音乐喷泉广场步行约 6 分钟",
+      "description": "东港海景公寓，适合家庭或朋友多人入住。",
+      "district": "中山区"
+    },
+    {
+      "id": "hotel_shahekou",
+      "name": "沙河口地铁站酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "area": "沙河口",
+      "node_id": "hotel_shahekou",
+      "price": {
+        "amount": 310,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "24 小时前台"
+      ],
+      "rating": 4.2,
+      "review_count": 84,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.3,
+          "text": "位置方便，房间不大但干净，前台响应很快。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.1,
+          "text": "价格合适，晚上比较安静，早餐选择不算多。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "沙河口地铁站步行约 5 分钟",
+      "description": "靠近地铁站的经济型住宿，适合预算有限的短途行程。",
+      "district": "沙河口区"
+    },
+    {
+      "id": "hotel_renmin_square",
+      "name": "人民广场精品酒店（样例）",
+      "level": "boutique",
+      "level_label": "精品型",
+      "district": "西岗区",
+      "area": "人民广场",
+      "node_id": "hotel_renmin_square",
+      "price": {
+        "amount": 480,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "设计客房",
+        "咖啡吧",
+        "早餐",
+        "停车场"
+      ],
+      "rating": 4.6,
+      "review_count": 78,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.6,
+          "text": "公共区域有设计感，位置方便，早餐和服务都稳定。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.4,
+          "text": "房间偏紧凑但干净，适合短住。"
+        }
+      ],
+      "image_keys": [
+        "lobby",
+        "room",
+        "restaurant"
+      ],
+      "location_note": "人民广场地铁站步行约 5 分钟",
+      "description": "位于西岗区人民广场附近的精品住宿，适合城市中心漫步。"
+    },
+    {
+      "id": "hotel_forest_park",
+      "name": "森林动物园亲子酒店（样例）",
+      "level": "family",
+      "level_label": "亲子型",
+      "district": "西岗区",
+      "area": "森林动物园",
+      "node_id": "hotel_forest_park",
+      "price": {
+        "amount": 560,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 3,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "亲子房",
+        "儿童早餐",
+        "餐厅",
+        "停车场"
+      ],
+      "rating": 4.5,
+      "review_count": 102,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "带孩子住很方便，房间活动空间够，早餐有儿童选择。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "停车方便，离景区不远，晚上安静。"
+        }
+      ],
+      "image_keys": [
+        "family",
+        "pool",
+        "restaurant"
+      ],
+      "location_note": "森林动物园车程约 6 分钟",
+      "description": "靠近森林动物园的亲子住宿，适合带孩子慢慢玩。"
+    },
+    {
+      "id": "hotel_lvshun_bay",
+      "name": "旅顺口海景酒店（样例）",
+      "level": "seaview",
+      "level_label": "海景型",
+      "district": "旅顺口区",
+      "area": "旅顺口",
+      "node_id": "hotel_lvshun_bay",
+      "price": {
+        "amount": 420,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "海景房",
+        "餐厅",
+        "停车场",
+        "早餐"
+      ],
+      "rating": 4.4,
+      "review_count": 61,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.6,
+          "text": "窗外能看到海，傍晚散步很舒服。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.4,
+          "text": "房间整洁，餐厅选择不多，适合自驾。"
+        }
+      ],
+      "image_keys": [
+        "seaview",
+        "room",
+        "restaurant"
+      ],
+      "location_note": "旅顺口海边车程约 8 分钟",
+      "description": "旅顺口区的海景住宿，适合把旅顺博物馆和海岸线放在同一天。"
+    },
+    {
+      "id": "hotel_lvshun_oldtown",
+      "name": "旅顺老街客栈（样例）",
+      "level": "boutique",
+      "level_label": "精品型",
+      "district": "旅顺口区",
+      "area": "旅顺老城",
+      "node_id": "hotel_lvshun_oldtown",
+      "price": {
+        "amount": 300,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "设计客房",
+        "茶室",
+        "早餐",
+        "行李寄存"
+      ],
+      "rating": 4.3,
+      "review_count": 48,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.6,
+          "text": "公共区域有设计感，位置方便，早餐和服务都稳定。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.4,
+          "text": "房间偏紧凑但干净，适合短住。"
+        }
+      ],
+      "image_keys": [
+        "lobby",
+        "room",
+        "restaurant"
+      ],
+      "location_note": "旅顺老城步行约 4 分钟",
+      "description": "旅顺老城的小型客栈，适合历史街区半日游。"
+    },
+    {
+      "id": "hotel_jinzhou_city",
+      "name": "金州城区商务酒店（样例）",
+      "level": "business",
+      "level_label": "商务型",
+      "district": "金州区",
+      "area": "金州城区",
+      "node_id": "hotel_jinzhou_city",
+      "price": {
+        "amount": 320,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "会议室",
+        "早餐",
+        "停车场",
+        "健身房"
+      ],
+      "rating": 4.3,
+      "review_count": 72,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.4,
+          "text": "临时出差住一晚，桌子和网络够用，停车方便。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.2,
+          "text": "位置好找，早餐偏简单。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "meeting",
+        "gym"
+      ],
+      "location_note": "金州城区中心步行约 6 分钟",
+      "description": "金州城区的商务住宿，适合金州站周边行程。"
+    },
+    {
+      "id": "hotel_jinshitan_resort",
+      "name": "金石滩度假酒店（样例）",
+      "level": "resort",
+      "level_label": "度假型",
+      "district": "金州区",
+      "area": "金石滩",
+      "node_id": "hotel_jinshitan_resort",
+      "price": {
+        "amount": 760,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 3,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "海景房",
+        "泳池",
+        "餐厅",
+        "停车场"
+      ],
+      "rating": 4.7,
+      "review_count": 164,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "度假氛围不错，餐厅和停车场都方便。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "适合慢住，周边自然景观比市区安静。"
+        }
+      ],
+      "image_keys": [
+        "seaview",
+        "pool",
+        "restaurant"
+      ],
+      "location_note": "金石滩地质公园车程约 10 分钟",
+      "description": "金石滩度假住宿，适合把地质公园和海边放在同一天。"
+    },
+    {
+      "id": "hotel_pulandian",
+      "name": "普兰店城区酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "普兰店区",
+      "area": "普兰店城区",
+      "node_id": "hotel_pulandian",
+      "price": {
+        "amount": 290,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "停车场",
+        "24 小时前台"
+      ],
+      "rating": 4.1,
+      "review_count": 54,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.2,
+          "text": "价格合适，房间干净，前台响应快。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "交通方便，早餐选择不多。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "普兰店站车程约 8 分钟",
+      "description": "普兰店城区的经济型住宿，适合过渡一晚。"
+    },
+    {
+      "id": "hotel_pulandian_hotspring",
+      "name": "普兰店温泉度假酒店（样例）",
+      "level": "resort",
+      "level_label": "度假型",
+      "district": "普兰店区",
+      "area": "安波温泉",
+      "node_id": "hotel_pulandian_hotspring",
+      "price": {
+        "amount": 520,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "温泉",
+        "餐厅",
+        "停车场",
+        "健身房"
+      ],
+      "rating": 4.5,
+      "review_count": 88,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "度假氛围不错，餐厅和停车场都方便。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "适合慢住，周边自然景观比市区安静。"
+        }
+      ],
+      "image_keys": [
+        "pool",
+        "room",
+        "restaurant"
+      ],
+      "location_note": "安波温泉区域，建议自驾",
+      "description": "普兰店温泉度假住宿，适合以温泉为主要目的的短途行程。"
+    },
+    {
+      "id": "hotel_wafangdian",
+      "name": "瓦房店中心酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "瓦房店市",
+      "area": "瓦房店城区",
+      "node_id": "hotel_wafangdian",
+      "price": {
+        "amount": 280,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "停车场",
+        "24 小时前台"
+      ],
+      "rating": 4.1,
+      "review_count": 47,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.2,
+          "text": "价格合适，房间干净，前台响应快。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "交通方便，早餐选择不多。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "瓦房店站车程约 7 分钟",
+      "description": "瓦房店城区的经济型住宿，适合火车到达后的过渡。"
+    },
+    {
+      "id": "hotel_wafangdian_hotspring",
+      "name": "瓦房店温泉酒店（样例）",
+      "level": "resort",
+      "level_label": "度假型",
+      "district": "瓦房店市",
+      "area": "龙门温泉",
+      "node_id": "hotel_wafangdian_hotspring",
+      "price": {
+        "amount": 480,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "温泉",
+        "餐厅",
+        "停车场",
+        "健身房"
+      ],
+      "rating": 4.4,
+      "review_count": 69,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "度假氛围不错，餐厅和停车场都方便。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "适合慢住，周边自然景观比市区安静。"
+        }
+      ],
+      "image_keys": [
+        "pool",
+        "room",
+        "restaurant"
+      ],
+      "location_note": "龙门温泉区域，建议自驾",
+      "description": "瓦房店温泉度假住宿，适合自驾与慢住。"
+    },
+    {
+      "id": "hotel_zhuanghe",
+      "name": "庄河城区酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "庄河市",
+      "area": "庄河城区",
+      "node_id": "hotel_zhuanghe",
+      "price": {
+        "amount": 300,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "停车场",
+        "24 小时前台"
+      ],
+      "rating": 4.1,
+      "review_count": 58,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.2,
+          "text": "价格合适，房间干净，前台响应快。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "交通方便，早餐选择不多。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "庄河站车程约 8 分钟",
+      "description": "庄河城区的经济型住宿，适合作为庄河周边行程的落脚点。"
+    },
+    {
+      "id": "hotel_zhuanghe_coast",
+      "name": "庄河海滨度假酒店（样例）",
+      "level": "resort",
+      "level_label": "度假型",
+      "district": "庄河市",
+      "area": "庄河海滨",
+      "node_id": "hotel_zhuanghe_coast",
+      "price": {
+        "amount": 460,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "海景房",
+        "餐厅",
+        "停车场",
+        "亲子设施"
+      ],
+      "rating": 4.5,
+      "review_count": 93,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.7,
+          "text": "度假氛围不错，餐厅和停车场都方便。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.5,
+          "text": "适合慢住，周边自然景观比市区安静。"
+        }
+      ],
+      "image_keys": [
+        "seaview",
+        "family",
+        "restaurant"
+      ],
+      "location_note": "庄河海滨区域，建议自驾",
+      "description": "庄河海滨的度假住宿，适合海边慢住。"
+    },
+    {
+      "id": "hotel_changhai_island",
+      "name": "长海海岛酒店（样例）",
+      "level": "seaview",
+      "level_label": "海景型",
+      "district": "长海县",
+      "area": "大长山岛",
+      "node_id": "hotel_changhai_island",
+      "price": {
+        "amount": 520,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "海景房",
+        "餐厅",
+        "码头接驳",
+        "停车场"
+      ],
+      "rating": 4.4,
+      "review_count": 44,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.6,
+          "text": "窗外能看到海，傍晚散步很舒服。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.4,
+          "text": "房间整洁，餐厅选择不多，适合自驾。"
+        }
+      ],
+      "image_keys": [
+        "seaview",
+        "room",
+        "restaurant"
+      ],
+      "location_note": "大长山岛码头车程约 10 分钟",
+      "description": "长海县海岛住宿，需结合船班安排行程。"
+    },
+    {
+      "id": "hotel_changhai_fisher",
+      "name": "长海渔家民宿（样例）",
+      "level": "boutique",
+      "level_label": "精品型",
+      "district": "长海县",
+      "area": "大长山岛",
+      "node_id": "hotel_changhai_fisher",
+      "price": {
+        "amount": 350,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "渔家早餐",
+        "海景房",
+        "行李寄存",
+        "洗衣房"
+      ],
+      "rating": 4.3,
+      "review_count": 37,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.6,
+          "text": "公共区域有设计感，位置方便，早餐和服务都稳定。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.4,
+          "text": "房间偏紧凑但干净，适合短住。"
+        }
+      ],
+      "image_keys": [
+        "family",
+        "seaview",
+        "restaurant"
+      ],
+      "location_note": "大长山岛渔村区域，需提前联系接驳",
+      "description": "长海县渔家民宿，适合海岛慢住与海鲜体验。"
+    },
+    {
+      "id": "hotel_lvshun_museum",
+      "name": "旅顺博物馆附近酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "旅顺口区",
+      "area": "旅顺博物馆",
+      "node_id": "hotel_lvshun_museum",
+      "price": {
+        "amount": 260,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "停车场",
+        "24 小时前台"
+      ],
+      "rating": 4.1,
+      "review_count": 39,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.1,
+          "text": "位置好找，房间干净，适合赶车或过渡一晚。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "价格合适，早餐简单，前台办理快。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "旅顺博物馆步行约 6 分钟",
+      "description": "靠近旅顺博物馆的经济型住宿，适合历史街区一日游。"
+    },
+    {
+      "id": "hotel_jinzhou_station",
+      "name": "金州站快捷酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "金州区",
+      "area": "金州站",
+      "node_id": "hotel_jinzhou_station",
+      "price": {
+        "amount": 260,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "停车场",
+        "24 小时前台"
+      ],
+      "rating": 4.1,
+      "review_count": 52,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.1,
+          "text": "位置好找，房间干净，适合赶车或过渡一晚。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "价格合适，早餐简单，前台办理快。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "金州站步行约 5 分钟",
+      "description": "金州站旁的快捷住宿，适合火车到达后的过渡。"
+    },
+    {
+      "id": "hotel_pulandian_station",
+      "name": "普兰店站快捷酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "普兰店区",
+      "area": "普兰店站",
+      "node_id": "hotel_pulandian_station",
+      "price": {
+        "amount": 270,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "停车场",
+        "24 小时前台"
+      ],
+      "rating": 4.1,
+      "review_count": 46,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.1,
+          "text": "位置好找，房间干净，适合赶车或过渡一晚。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "价格合适，早餐简单，前台办理快。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "普兰店站步行约 6 分钟",
+      "description": "普兰店站旁的快捷住宿，适合中转。"
+    },
+    {
+      "id": "hotel_wafangdian_station",
+      "name": "瓦房店站快捷酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "瓦房店市",
+      "area": "瓦房店站",
+      "node_id": "hotel_wafangdian_station",
+      "price": {
+        "amount": 260,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "停车场",
+        "24 小时前台"
+      ],
+      "rating": 4.0,
+      "review_count": 41,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.1,
+          "text": "位置好找，房间干净，适合赶车或过渡一晚。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "价格合适，早餐简单，前台办理快。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "瓦房店站步行约 5 分钟",
+      "description": "瓦房店站旁的快捷住宿，适合火车出行。"
+    },
+    {
+      "id": "hotel_zhuanghe_station",
+      "name": "庄河站快捷酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "庄河市",
+      "area": "庄河站",
+      "node_id": "hotel_zhuanghe_station",
+      "price": {
+        "amount": 270,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "停车场",
+        "24 小时前台"
+      ],
+      "rating": 4.1,
+      "review_count": 39,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.1,
+          "text": "位置好找，房间干净，适合赶车或过渡一晚。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "价格合适，早餐简单，前台办理快。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "庄河站步行约 5 分钟",
+      "description": "庄河站旁的快捷住宿，适合作为周边行程的中转。"
+    },
+    {
+      "id": "hotel_changhai_port",
+      "name": "长海码头酒店（样例）",
+      "level": "economy",
+      "level_label": "经济型",
+      "district": "长海县",
+      "area": "大长山岛码头",
+      "node_id": "hotel_changhai_port",
+      "price": {
+        "amount": 300,
+        "unit": "per_room_per_night",
+        "charge": "per_night"
+      },
+      "max_guests_per_room": 2,
+      "breakfast_included": true,
+      "verification": "estimated",
+      "source_id": "src_hotel_sample",
+      "pending": [
+        "房态、早餐形式与实际价格需预订时确认"
+      ],
+      "facilities": [
+        "免费 Wi-Fi",
+        "早餐",
+        "码头接驳",
+        "行李寄存"
+      ],
+      "rating": 4.2,
+      "review_count": 31,
+      "reviews": [
+        {
+          "author": "住客 A",
+          "date": "2026-09",
+          "score": 4.1,
+          "text": "位置好找，房间干净，适合赶车或过渡一晚。"
+        },
+        {
+          "author": "住客 B",
+          "date": "2026-08",
+          "score": 4.0,
+          "text": "价格合适，早餐简单，前台办理快。"
+        }
+      ],
+      "image_keys": [
+        "room",
+        "lobby",
+        "restaurant"
+      ],
+      "location_note": "大长山岛码头步行约 4 分钟",
+      "description": "长海县码头旁的便捷住宿，适合赶船。"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "dataset_name": "大连两日出行教学样例",
+  "dataset_type": "teaching_sample",
+  "destination": {
+    "id": "dalian",
+    "name": "大连",
+    "region": "辽宁省",
+    "timezone": "Asia/Shanghai"
+  },
+  "as_of": "2026-10-01",
+  "valid_until": "2027-04-30",
+  "currency": "CNY",
+  "currency_symbol": "¥",
+  "notice": "全部价格、开放时间、交通耗时与房态均为课程教学样例，不是实时数据，也不构成预订依据。出行前请以景区、酒店、铁路/航空及地图服务的官方信息为准。",
+  "data_status_legend": {
+    "verified": "已核对（仅在所选教学样例内部一致，不代表实时信息）",
+    "estimated": "估算（来自教学整理或按参数推算，需要出行前复核）",
+    "pending": "待确认（存在季节性、房态、预约或临时闭馆等不确定因素）"
+  },
+  "defaults": {
+    "days": 2,
+    "travelers": 2,
+    "origin_id": "beijing",
+    "budget_amount": 4200,
+    "budget_basis": "total",
+    "included_categories": [
+      "tickets",
+      "lodging",
+      "meals",
+      "local_transport",
+      "intercity"
+    ],
+    "hotel_id": "hotel_comfort",
+    "dining_tier": "standard",
+    "transport_mode": "mixed",
+    "pace": "relaxed",
+    "arrival_time": "09:30",
+    "departure_time": "18:00"
+  },
+  "limits": {
+    "travelers_min": 1,
+    "travelers_max": 8,
+    "days_min": 1,
+    "days_max": 7
+  },
+  "preference_tags": [
+    {
+      "id": "sea",
+      "label": "看海",
+      "emoji": "🌊",
+      "description": "海边步道、广场与海岸线"
+    },
+    {
+      "id": "nature",
+      "label": "自然",
+      "emoji": "🌿",
+      "description": "动物园、地质景观与公园"
+    },
+    {
+      "id": "culture",
+      "label": "人文",
+      "emoji": "🏛️",
+      "description": "博物馆、历史街区与城市文化"
+    },
+    {
+      "id": "family",
+      "label": "亲子",
+      "emoji": "🧒",
+      "description": "适合带孩子慢慢逛"
+    },
+    {
+      "id": "food",
+      "label": "美食",
+      "emoji": "🍜",
+      "description": "留出本地餐饮与海鲜时间"
+    },
+    {
+      "id": "night",
+      "label": "夜景",
+      "emoji": "🌃",
+      "description": "傍晚与夜间开放的城市空间"
+    },
+    {
+      "id": "photo",
+      "label": "摄影",
+      "emoji": "📷",
+      "description": "适合拍照的城市与海岸机位"
+    },
+    {
+      "id": "relaxed",
+      "label": "不赶路",
+      "emoji": "☕",
+      "description": "减少折返，保留休息余量"
+    }
+  ],
+  "pace_profiles": {
+    "relaxed": {
+      "label": "轻松",
+      "description": "每天最多 2 个主要景点，留出吃饭和休息时间",
+      "max_attractions_per_day": 2,
+      "day_end": "18:30"
+    },
+    "balanced": {
+      "label": "适中",
+      "description": "每天最多 3 个主要景点，兼顾体验与效率",
+      "max_attractions_per_day": 3,
+      "day_end": "19:30"
+    },
+    "packed": {
+      "label": "紧凑",
+      "description": "每天最多 4 个主要景点，适合时间有限的旅行",
+      "max_attractions_per_day": 4,
+      "day_end": "20:30"
+    }
+  },
+  "budget_categories": [
+    {
+      "id": "tickets",
+      "label": "景点门票",
+      "description": "景区大门票及行程中列明的必付门票"
+    },
+    {
+      "id": "lodging",
+      "label": "住宿",
+      "description": "按房间与晚数计算，默认含早餐"
+    },
+    {
+      "id": "meals",
+      "label": "餐饮",
+      "description": "按人数与餐次估算，不含酒水与加餐"
+    },
+    {
+      "id": "local_transport",
+      "label": "市内交通",
+      "description": "景点之间及车站/机场接驳"
+    },
+    {
+      "id": "intercity",
+      "label": "城际交通",
+      "description": "出发地往返大连的估算费用"
+    }
+  ],
+  "planning": {
+    "day_start_default": "08:45",
+    "attraction_buffer_minutes": 10,
+    "departure_buffer_minutes": 90,
+    "max_wait_for_opening_minutes": 60,
+    "lunch_window": [
+      "11:30",
+      "14:00"
+    ],
+    "dinner_window": [
+      "17:00",
+      "20:00"
+    ],
+    "meal_note": "餐饮费用按每日午餐、晚餐估算，不锁定具体餐厅；早餐默认由酒店包含。"
+  }
+}

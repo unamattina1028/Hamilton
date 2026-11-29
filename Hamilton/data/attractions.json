@@ -1,0 +1,942 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-01",
+  "valid_until": "2027-04-30",
+  "notice": "景点资料为课程教学样例。开放时间、最后入场与门票均非实时数据，出行前必须以景区官方公告为准。",
+  "attractions": [
+    {
+      "id": "xinghai_square",
+      "name": "星海广场",
+      "district": "沙河口区",
+      "summary": "临海开阔的城市广场，适合看海、散步和看夜景，免费且时间灵活。",
+      "tags": [
+        "sea",
+        "night",
+        "photo",
+        "relaxed"
+      ],
+      "coordinates": {
+        "lat": 38.8804,
+        "lon": 121.5874
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "00:00",
+            "24:00"
+          ],
+          "tue": [
+            "00:00",
+            "24:00"
+          ],
+          "wed": [
+            "00:00",
+            "24:00"
+          ],
+          "thu": [
+            "00:00",
+            "24:00"
+          ],
+          "fri": [
+            "00:00",
+            "24:00"
+          ],
+          "sat": [
+            "00:00",
+            "24:00"
+          ],
+          "sun": [
+            "00:00",
+            "24:00"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": null,
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 75,
+        "min_minutes": 45,
+        "max_minutes": 120,
+        "best_time": "傍晚",
+        "intensity": "low"
+      },
+      "ticket": {
+        "amount": 0,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "广场公共区域"
+        ],
+        "verification": "verified"
+      },
+      "booking_required": false,
+      "verification": "verified",
+      "source_id": "src_xinghai",
+      "pending": [
+        "海边音乐喷泉是否开放以当日公告为准"
+      ]
+    },
+    {
+      "id": "laohutan",
+      "name": "老虎滩海洋公园",
+      "district": "中山区",
+      "summary": "包含极地馆、珊瑚馆等场馆的海滨主题公园，适合亲子和第一次来大连的游客。",
+      "tags": [
+        "sea",
+        "family",
+        "photo"
+      ],
+      "coordinates": {
+        "lat": 38.8735,
+        "lon": 121.677
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "08:00",
+            "17:00"
+          ],
+          "tue": [
+            "08:00",
+            "17:00"
+          ],
+          "wed": [
+            "08:00",
+            "17:00"
+          ],
+          "thu": [
+            "08:00",
+            "17:00"
+          ],
+          "fri": [
+            "08:00",
+            "17:00"
+          ],
+          "sat": [
+            "08:00",
+            "17:00"
+          ],
+          "sun": [
+            "08:00",
+            "17:00"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": "16:00",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 240,
+        "min_minutes": 180,
+        "max_minutes": 300,
+        "best_time": "上午",
+        "intensity": "high"
+      },
+      "ticket": {
+        "amount": 220,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "公园大门票（教学样例）"
+        ],
+        "verification": "estimated"
+      },
+      "booking_required": true,
+      "verification": "estimated",
+      "source_id": "src_laohutan",
+      "pending": [
+        "门票价格与场馆开放情况需出行前在官方渠道确认",
+        "旺季建议提前预约"
+      ]
+    },
+    {
+      "id": "bangchui_island",
+      "name": "棒棰岛景区",
+      "district": "中山区",
+      "summary": "海岸线与林地结合的海滨景区，节奏比主题公园慢，适合看海和拍照。",
+      "tags": [
+        "sea",
+        "nature",
+        "photo",
+        "relaxed"
+      ],
+      "coordinates": {
+        "lat": 38.8832,
+        "lon": 121.7163
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "08:00",
+            "16:30"
+          ],
+          "tue": [
+            "08:00",
+            "16:30"
+          ],
+          "wed": [
+            "08:00",
+            "16:30"
+          ],
+          "thu": [
+            "08:00",
+            "16:30"
+          ],
+          "fri": [
+            "08:00",
+            "16:30"
+          ],
+          "sat": [
+            "08:00",
+            "16:30"
+          ],
+          "sun": [
+            "08:00",
+            "16:30"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": "15:30",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 120,
+        "min_minutes": 60,
+        "max_minutes": 150,
+        "best_time": "上午",
+        "intensity": "medium"
+      },
+      "ticket": {
+        "amount": 20,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "景区大门票（教学样例）"
+        ],
+        "verification": "estimated"
+      },
+      "booking_required": true,
+      "verification": "estimated",
+      "source_id": "src_bangchui",
+      "pending": [
+        "预约方式、临时交通管制与开放范围需确认"
+      ]
+    },
+    {
+      "id": "forest_zoo",
+      "name": "大连森林动物园",
+      "district": "西岗区",
+      "summary": "依山而建的动物园，分圈养区和散养区，适合亲子但步行量较大。",
+      "tags": [
+        "nature",
+        "family"
+      ],
+      "coordinates": {
+        "lat": 38.8661,
+        "lon": 121.6305
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "08:30",
+            "16:30"
+          ],
+          "tue": [
+            "08:30",
+            "16:30"
+          ],
+          "wed": [
+            "08:30",
+            "16:30"
+          ],
+          "thu": [
+            "08:30",
+            "16:30"
+          ],
+          "fri": [
+            "08:30",
+            "16:30"
+          ],
+          "sat": [
+            "08:30",
+            "16:30"
+          ],
+          "sun": [
+            "08:30",
+            "16:30"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": "15:30",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 210,
+        "min_minutes": 150,
+        "max_minutes": 260,
+        "best_time": "上午",
+        "intensity": "high"
+      },
+      "ticket": {
+        "amount": 120,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "动物园大门票（教学样例）"
+        ],
+        "verification": "estimated"
+      },
+      "booking_required": false,
+      "verification": "estimated",
+      "source_id": "src_forest_zoo",
+      "pending": [
+        "园内索道、观光车等二次消费未计入"
+      ]
+    },
+    {
+      "id": "natural_history_museum",
+      "name": "大连自然博物馆",
+      "district": "沙河口区",
+      "summary": "以海洋生物和自然标本为特色的免费博物馆，周一通常闭馆，适合雨天或亲子备选。",
+      "tags": [
+        "culture",
+        "family",
+        "nature"
+      ],
+      "coordinates": {
+        "lat": 38.8858,
+        "lon": 121.5904
+      },
+      "opening": {
+        "weekly": {
+          "mon": null,
+          "tue": [
+            "09:00",
+            "16:30"
+          ],
+          "wed": [
+            "09:00",
+            "16:30"
+          ],
+          "thu": [
+            "09:00",
+            "16:30"
+          ],
+          "fri": [
+            "09:00",
+            "16:30"
+          ],
+          "sat": [
+            "09:00",
+            "16:30"
+          ],
+          "sun": [
+            "09:00",
+            "16:30"
+          ]
+        },
+        "closed_weekdays": [
+          "mon"
+        ],
+        "last_entry": "16:00",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 120,
+        "min_minutes": 60,
+        "max_minutes": 150,
+        "best_time": "下午",
+        "intensity": "low"
+      },
+      "ticket": {
+        "amount": 0,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "基本陈列"
+        ],
+        "verification": "verified"
+      },
+      "booking_required": true,
+      "verification": "verified",
+      "source_id": "src_natural_history",
+      "pending": [
+        "通常需提前预约，周一闭馆；节假日安排以馆方公告为准"
+      ]
+    },
+    {
+      "id": "dalian_museum",
+      "name": "大连博物馆",
+      "district": "沙河口区",
+      "summary": "了解大连城市历史的免费博物馆，室内参观受天气影响小。",
+      "tags": [
+        "culture",
+        "family"
+      ],
+      "coordinates": {
+        "lat": 38.9167,
+        "lon": 121.6167
+      },
+      "opening": {
+        "weekly": {
+          "mon": null,
+          "tue": [
+            "09:00",
+            "16:30"
+          ],
+          "wed": [
+            "09:00",
+            "16:30"
+          ],
+          "thu": [
+            "09:00",
+            "16:30"
+          ],
+          "fri": [
+            "09:00",
+            "16:30"
+          ],
+          "sat": [
+            "09:00",
+            "16:30"
+          ],
+          "sun": [
+            "09:00",
+            "16:30"
+          ]
+        },
+        "closed_weekdays": [
+          "mon"
+        ],
+        "last_entry": "16:00",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 90,
+        "min_minutes": 45,
+        "max_minutes": 120,
+        "best_time": "下午",
+        "intensity": "low"
+      },
+      "ticket": {
+        "amount": 0,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "基本陈列"
+        ],
+        "verification": "verified"
+      },
+      "booking_required": true,
+      "verification": "verified",
+      "source_id": "src_dalian_museum",
+      "pending": [
+        "预约要求与临展安排需确认"
+      ]
+    },
+    {
+      "id": "donggang",
+      "name": "东港音乐喷泉广场",
+      "district": "中山区",
+      "summary": "海边城市广场与夜景区域，音乐喷泉为季节性开放，适合傍晚散步。",
+      "tags": [
+        "sea",
+        "night",
+        "photo",
+        "relaxed"
+      ],
+      "coordinates": {
+        "lat": 38.925,
+        "lon": 121.674
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "00:00",
+            "24:00"
+          ],
+          "tue": [
+            "00:00",
+            "24:00"
+          ],
+          "wed": [
+            "00:00",
+            "24:00"
+          ],
+          "thu": [
+            "00:00",
+            "24:00"
+          ],
+          "fri": [
+            "00:00",
+            "24:00"
+          ],
+          "sat": [
+            "00:00",
+            "24:00"
+          ],
+          "sun": [
+            "00:00",
+            "24:00"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": null,
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 60,
+        "min_minutes": 30,
+        "max_minutes": 90,
+        "best_time": "傍晚",
+        "intensity": "low"
+      },
+      "ticket": {
+        "amount": 0,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "广场公共区域"
+        ],
+        "verification": "verified"
+      },
+      "booking_required": false,
+      "verification": "verified",
+      "source_id": "src_donggang",
+      "pending": [
+        "音乐喷泉仅在特定季节和时段开放，需当日确认"
+      ]
+    },
+    {
+      "id": "russo_street",
+      "name": "俄罗斯风情街",
+      "district": "西岗区",
+      "summary": "带历史建筑风貌的步行街区，适合短时拍照和顺路吃饭，商业化程度较高。",
+      "tags": [
+        "culture",
+        "photo",
+        "food"
+      ],
+      "coordinates": {
+        "lat": 38.9185,
+        "lon": 121.642
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "00:00",
+            "24:00"
+          ],
+          "tue": [
+            "00:00",
+            "24:00"
+          ],
+          "wed": [
+            "00:00",
+            "24:00"
+          ],
+          "thu": [
+            "00:00",
+            "24:00"
+          ],
+          "fri": [
+            "00:00",
+            "24:00"
+          ],
+          "sat": [
+            "00:00",
+            "24:00"
+          ],
+          "sun": [
+            "00:00",
+            "24:00"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": null,
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 60,
+        "min_minutes": 30,
+        "max_minutes": 90,
+        "best_time": "下午",
+        "intensity": "low"
+      },
+      "ticket": {
+        "amount": 0,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "街区公共区域"
+        ],
+        "verification": "verified"
+      },
+      "booking_required": false,
+      "verification": "verified",
+      "source_id": "src_russo",
+      "pending": [
+        "街区店铺营业时间各自不同"
+      ]
+    },
+    {
+      "id": "lvshun_museum",
+      "name": "旅顺博物馆",
+      "district": "旅顺口区",
+      "summary": "以历史与艺术藏品见长的博物馆，距离市区较远，适合对人文历史有明确兴趣的游客。",
+      "tags": [
+        "culture",
+        "history"
+      ],
+      "coordinates": {
+        "lat": 38.813,
+        "lon": 121.246
+      },
+      "opening": {
+        "weekly": {
+          "mon": null,
+          "tue": [
+            "09:00",
+            "16:00"
+          ],
+          "wed": [
+            "09:00",
+            "16:00"
+          ],
+          "thu": [
+            "09:00",
+            "16:00"
+          ],
+          "fri": [
+            "09:00",
+            "16:00"
+          ],
+          "sat": [
+            "09:00",
+            "16:00"
+          ],
+          "sun": [
+            "09:00",
+            "16:00"
+          ]
+        },
+        "closed_weekdays": [
+          "mon"
+        ],
+        "last_entry": "15:30",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 120,
+        "min_minutes": 60,
+        "max_minutes": 150,
+        "best_time": "上午",
+        "intensity": "low"
+      },
+      "ticket": {
+        "amount": 0,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "基本陈列"
+        ],
+        "verification": "verified"
+      },
+      "booking_required": true,
+      "verification": "verified",
+      "source_id": "src_lvshun",
+      "pending": [
+        "周一闭馆，需预约；往返市区约 1.5–2 小时，需单独留出半天"
+      ]
+    },
+    {
+      "id": "jinshitan_geopark",
+      "name": "金石滩滨海国家地质公园",
+      "district": "金普新区",
+      "summary": "以海蚀地貌和海岸奇石为特色的地质公园，距离市区较远，适合自然景观爱好者。",
+      "tags": [
+        "sea",
+        "nature",
+        "photo"
+      ],
+      "coordinates": {
+        "lat": 39.073,
+        "lon": 122.017
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "08:30",
+            "16:30"
+          ],
+          "tue": [
+            "08:30",
+            "16:30"
+          ],
+          "wed": [
+            "08:30",
+            "16:30"
+          ],
+          "thu": [
+            "08:30",
+            "16:30"
+          ],
+          "fri": [
+            "08:30",
+            "16:30"
+          ],
+          "sat": [
+            "08:30",
+            "16:30"
+          ],
+          "sun": [
+            "08:30",
+            "16:30"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": "15:30",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 180,
+        "min_minutes": 120,
+        "max_minutes": 240,
+        "best_time": "上午",
+        "intensity": "medium"
+      },
+      "ticket": {
+        "amount": 70,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "核心景区门票（教学样例）"
+        ],
+        "verification": "estimated"
+      },
+      "booking_required": false,
+      "verification": "estimated",
+      "source_id": "src_jinshitan",
+      "pending": [
+        "景区内交通、联票与季节性票价需确认"
+      ]
+    },
+    {
+      "id": "sunasia_ocean_world",
+      "name": "大连圣亚海洋世界",
+      "district": "沙河口区",
+      "summary": "靠近星海广场的海洋主题场馆，有海底通道和表演，适合亲子与第一次来大连的游客。",
+      "tags": [
+        "sea",
+        "family",
+        "photo"
+      ],
+      "coordinates": {
+        "lat": 38.8788,
+        "lon": 121.5905
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "09:00",
+            "17:00"
+          ],
+          "tue": [
+            "09:00",
+            "17:00"
+          ],
+          "wed": [
+            "09:00",
+            "17:00"
+          ],
+          "thu": [
+            "09:00",
+            "17:00"
+          ],
+          "fri": [
+            "09:00",
+            "17:00"
+          ],
+          "sat": [
+            "09:00",
+            "17:00"
+          ],
+          "sun": [
+            "09:00",
+            "17:00"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": "16:00",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 180,
+        "min_minutes": 120,
+        "max_minutes": 240,
+        "best_time": "上午",
+        "intensity": "high"
+      },
+      "ticket": {
+        "amount": 190,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "场馆大门票（教学样例）"
+        ],
+        "verification": "estimated"
+      },
+      "booking_required": true,
+      "verification": "estimated",
+      "source_id": "src_sunasia",
+      "pending": [
+        "门票价格、表演场次与预约要求需在官方渠道确认"
+      ]
+    },
+    {
+      "id": "shell_museum",
+      "name": "大连贝壳博物馆",
+      "district": "沙河口区",
+      "summary": "以贝壳与海洋生物标本为主题的专题博物馆，室内参观受天气影响小，适合亲子备选。",
+      "tags": [
+        "culture",
+        "family",
+        "nature"
+      ],
+      "coordinates": {
+        "lat": 38.8812,
+        "lon": 121.5893
+      },
+      "opening": {
+        "weekly": {
+          "mon": null,
+          "tue": [
+            "09:00",
+            "16:30"
+          ],
+          "wed": [
+            "09:00",
+            "16:30"
+          ],
+          "thu": [
+            "09:00",
+            "16:30"
+          ],
+          "fri": [
+            "09:00",
+            "16:30"
+          ],
+          "sat": [
+            "09:00",
+            "16:30"
+          ],
+          "sun": [
+            "09:00",
+            "16:30"
+          ]
+        },
+        "closed_weekdays": [
+          "mon"
+        ],
+        "last_entry": "16:00",
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 90,
+        "min_minutes": 45,
+        "max_minutes": 120,
+        "best_time": "下午",
+        "intensity": "low"
+      },
+      "ticket": {
+        "amount": 60,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "基本陈列（教学样例）"
+        ],
+        "verification": "estimated"
+      },
+      "booking_required": false,
+      "verification": "estimated",
+      "source_id": "src_shell_museum",
+      "pending": [
+        "门票、周一闭馆与临展安排需确认"
+      ]
+    },
+    {
+      "id": "binhai_road",
+      "name": "滨海路（中段）",
+      "district": "中山区",
+      "summary": "沿山海之间的城市滨海步道，适合看海、散步和拍照，免费且时间安排灵活。",
+      "tags": [
+        "sea",
+        "nature",
+        "photo",
+        "relaxed"
+      ],
+      "coordinates": {
+        "lat": 38.8695,
+        "lon": 121.651
+      },
+      "opening": {
+        "weekly": {
+          "mon": [
+            "00:00",
+            "24:00"
+          ],
+          "tue": [
+            "00:00",
+            "24:00"
+          ],
+          "wed": [
+            "00:00",
+            "24:00"
+          ],
+          "thu": [
+            "00:00",
+            "24:00"
+          ],
+          "fri": [
+            "00:00",
+            "24:00"
+          ],
+          "sat": [
+            "00:00",
+            "24:00"
+          ],
+          "sun": [
+            "00:00",
+            "24:00"
+          ]
+        },
+        "closed_weekdays": [],
+        "last_entry": null,
+        "special_closures": []
+      },
+      "visit": {
+        "recommended_minutes": 90,
+        "min_minutes": 45,
+        "max_minutes": 150,
+        "best_time": "傍晚",
+        "intensity": "low"
+      },
+      "ticket": {
+        "amount": 0,
+        "unit": "per_person",
+        "charge": "per_visit",
+        "includes": [
+          "公共步道"
+        ],
+        "verification": "verified"
+      },
+      "booking_required": false,
+      "verification": "verified",
+      "source_id": "src_binhai_road",
+      "pending": [
+        "部分路段可能因天气、施工或交通管制临时关闭"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "notice": "用于课堂演示的固定请求样例，日期为示例日期，价格来自本地教学数据。",
+  "samples": [
+    {
+      "id": "weekend_normal",
+      "label": "周末两日 · 正常样例",
+      "badge": "推荐演示",
+      "description": "两人从北京出发，总预算 4200 元，想看海、不赶路，必去老虎滩和星海广场。",
+      "request": {
+        "destination_id": "dalian",
+        "start_date": "2026-11-07",
+        "end_date": "2026-11-08",
+        "travelers": 2,
+        "origin_id": "beijing",
+        "budget": {
+          "amount": 4200,
+          "basis": "total"
+        },
+        "included_categories": [
+          "tickets",
+          "lodging",
+          "meals",
+          "local_transport",
+          "intercity"
+        ],
+        "preferences": ["sea", "nature", "food", "relaxed"],
+        "pace": "relaxed",
+        "hotel_id": "hotel_comfort",
+        "dining_tier": "standard",
+        "transport_mode": "mixed",
+        "must_visit": ["laohutan", "xinghai_square"],
+        "avoid": ["lvshun_museum"],
+        "arrival_time": "09:30",
+        "departure_time": "18:00",
+        "day_start_times": {},
+        "closed_poi_ids": [],
+        "notes": "不想赶路，希望每天留一点海边散步时间。"
+      }
+    },
+    {
+      "id": "budget_conflict",
+      "label": "预算冲突 · 不可行样例",
+      "badge": "校验演示",
+      "description": "两人大连本地，只把门票纳入总预算 300 元，却必去老虎滩；最低门票已达 440 元。",
+      "request": {
+        "destination_id": "dalian",
+        "start_date": "2026-11-14",
+        "end_date": "2026-11-15",
+        "travelers": 2,
+        "origin_id": "dalian_local",
+        "budget": {
+          "amount": 300,
+          "basis": "total"
+        },
+        "included_categories": ["tickets"],
+        "preferences": ["sea", "family"],
+        "pace": "relaxed",
+        "hotel_id": "hotel_economy",
+        "dining_tier": "simple",
+        "transport_mode": "public",
+        "must_visit": ["laohutan"],
+        "avoid": [],
+        "arrival_time": "09:00",
+        "departure_time": "18:00",
+        "day_start_times": {},
+        "closed_poi_ids": [],
+        "notes": "重点演示：必去景点最低门票已经超过总预算，不能悄悄忽略。"
+      }
+    },
+    {
+      "id": "late_start",
+      "label": "第二天晚出发 · 调整样例",
+      "badge": "调整演示",
+      "description": "在正常样例基础上，第二天 10:30 才出发；用于观察首项时间后移与全天复查。",
+      "request": {
+        "destination_id": "dalian",
+        "start_date": "2026-11-07",
+        "end_date": "2026-11-08",
+        "travelers": 2,
+        "origin_id": "beijing",
+        "budget": {
+          "amount": 4200,
+          "basis": "total"
+        },
+        "included_categories": [
+          "tickets",
+          "lodging",
+          "meals",
+          "local_transport",
+          "intercity"
+        ],
+        "preferences": ["sea", "nature", "food", "relaxed"],
+        "pace": "relaxed",
+        "hotel_id": "hotel_comfort",
+        "dining_tier": "standard",
+        "transport_mode": "mixed",
+        "must_visit": ["laohutan", "xinghai_square"],
+        "avoid": ["lvshun_museum"],
+        "arrival_time": "09:30",
+        "departure_time": "18:00",
+        "day_start_times": {
+          "2": "10:30"
+        },
+        "closed_poi_ids": [],
+        "notes": "第二天想睡晚一点，10:30 从酒店出发。"
+      }
+    }
+  ]
+}

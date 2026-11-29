@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-01",
+  "valid_until": "2027-04-30",
+  "notice": "交通耗时与票价按节点坐标和统一参数推算，是教学估算，不是实时导航、路况或票价。接驳时间已包含取行李/步行缓冲的一部分，实际出行请以地图与运营方信息为准。",
+  "modes": {
+    "public": {
+      "label": "公共交通优先",
+      "description": "地铁/公交 + 步行，按人次计费",
+      "speed_kmh": 16,
+      "fixed_minutes": 12,
+      "detour_factor": 1.35,
+      "fare": {
+        "base": 2.0,
+        "per_km": 0.22,
+        "minimum": 2.0,
+        "maximum": 6.0,
+        "unit": "per_person",
+        "charge": "per_ride"
+      }
+    },
+    "taxi": {
+      "label": "打车优先",
+      "description": "出租车/网约车，按车次计费，适合 3–4 人或携带行李",
+      "speed_kmh": 23,
+      "fixed_minutes": 6,
+      "detour_factor": 1.3,
+      "seats_per_vehicle": 4,
+      "fare": {
+        "base": 10.0,
+        "per_km": 2.4,
+        "minimum": 10.0,
+        "maximum": null,
+        "unit": "per_group",
+        "charge": "per_ride"
+      }
+    },
+    "mixed": {
+      "label": "智能混用",
+      "description": "逐段比较公共交通与打车的总价，选择更便宜的一种；时间优先时仍建议打车",
+      "strategy": "cheapest_total",
+      "taxi_min_group": 3
+    }
+  },
+  "planning": {
+    "walking_and_waiting_buffer_minutes": 5,
+    "arrival_luggage_buffer_minutes": 20,
+    "departure_station_buffer_minutes": 90,
+    "same_node_minutes": 0
+  },
+  "nodes": {
+    "hotel_economy": {
+      "name": "中山广场经济型酒店（样例）",
+      "lat": 38.9185,
+      "lon": 121.635
+    },
+    "hotel_comfort": {
+      "name": "星海广场舒适型酒店（样例）",
+      "lat": 38.883,
+      "lon": 121.592
+    },
+    "hotel_family": {
+      "name": "东港亲子酒店（样例）",
+      "lat": 38.923,
+      "lon": 121.67
+    },
+    "dalian_north": {
+      "name": "大连北站",
+      "lat": 38.997,
+      "lon": 121.615
+    },
+    "dalian_airport": {
+      "name": "大连周水子国际机场",
+      "lat": 38.965,
+      "lon": 121.538
+    },
+    "xinghai_square": {
+      "name": "星海广场",
+      "lat": 38.8804,
+      "lon": 121.5874
+    },
+    "laohutan": {
+      "name": "老虎滩海洋公园",
+      "lat": 38.8735,
+      "lon": 121.677
+    },
+    "bangchui_island": {
+      "name": "棒棰岛景区",
+      "lat": 38.8832,
+      "lon": 121.7163
+    },
+    "forest_zoo": {
+      "name": "大连森林动物园",
+      "lat": 38.8661,
+      "lon": 121.6305
+    },
+    "natural_history_museum": {
+      "name": "大连自然博物馆",
+      "lat": 38.8858,
+      "lon": 121.5904
+    },
+    "dalian_museum": {
+      "name": "大连博物馆",
+      "lat": 38.9167,
+      "lon": 121.6167
+    },
+    "donggang": {
+      "name": "东港音乐喷泉广场",
+      "lat": 38.925,
+      "lon": 121.674
+    },
+    "russo_street": {
+      "name": "俄罗斯风情街",
+      "lat": 38.9185,
+      "lon": 121.642
+    },
+    "lvshun_museum": {
+      "name": "旅顺博物馆",
+      "lat": 38.813,
+      "lon": 121.246
+    },
+    "jinshitan_geopark": {
+      "name": "金石滩滨海国家地质公园",
+      "lat": 39.073,
+      "lon": 122.017
+    },
+    "hotel_business": {
+      "name": "青泥洼桥商务酒店（样例）",
+      "lat": 38.9182,
+      "lon": 121.633
+    },
+    "hotel_xianlu": {
+      "name": "西安路经济酒店（样例）",
+      "lat": 38.913,
+      "lon": 121.605
+    },
+    "hotel_seaview": {
+      "name": "星海广场海景酒店（样例）",
+      "lat": 38.8815,
+      "lon": 121.59
+    },
+    "hotel_laohutan": {
+      "name": "老虎滩度假酒店（样例）",
+      "lat": 38.8725,
+      "lon": 121.674
+    },
+    "hotel_north": {
+      "name": "大连北站便捷酒店（样例）",
+      "lat": 38.9965,
+      "lon": 121.6155
+    },
+    "hotel_airport": {
+      "name": "机场空港酒店（样例）",
+      "lat": 38.965,
+      "lon": 121.538
+    },
+    "hotel_fujiazhuang": {
+      "name": "付家庄海滨度假酒店（样例）",
+      "lat": 38.858,
+      "lon": 121.626
+    },
+    "sunasia_ocean_world": {
+      "name": "大连圣亚海洋世界",
+      "lat": 38.8788,
+      "lon": 121.5905
+    },
+    "shell_museum": {
+      "name": "大连贝壳博物馆",
+      "lat": 38.8812,
+      "lon": 121.5893
+    },
+    "binhai_road": {
+      "name": "滨海路（中段）",
+      "lat": 38.8695,
+      "lon": 121.651
+    },
+    "hotel_zhongshan_boutique": {
+      "name": "中山广场精品酒店（样例）",
+      "lat": 38.9183,
+      "lon": 121.636
+    },
+    "hotel_xinghai_family": {
+      "name": "星海广场亲子公寓（样例）",
+      "lat": 38.8808,
+      "lon": 121.5915
+    },
+    "hotel_heishijiao": {
+      "name": "黑石礁高校区酒店（样例）",
+      "lat": 38.873,
+      "lon": 121.557
+    },
+    "hotel_gaoxin": {
+      "name": "高新园区科技酒店（样例）",
+      "lat": 38.858,
+      "lon": 121.54
+    },
+    "hotel_donggang_apartment": {
+      "name": "东港海景公寓（样例）",
+      "lat": 38.9245,
+      "lon": 121.672
+    },
+    "hotel_shahekou": {
+      "name": "沙河口地铁站酒店（样例）",
+      "lat": 38.904,
+      "lon": 121.594
+    },
+    "hotel_renmin_square": {
+      "name": "人民广场精品酒店（样例）",
+      "lat": 38.9135,
+      "lon": 121.612
+    },
+    "hotel_forest_park": {
+      "name": "森林动物园亲子酒店（样例）",
+      "lat": 38.8685,
+      "lon": 121.632
+    },
+    "hotel_lvshun_bay": {
+      "name": "旅顺口海景酒店（样例）",
+      "lat": 38.813,
+      "lon": 121.258
+    },
+    "hotel_lvshun_oldtown": {
+      "name": "旅顺老街客栈（样例）",
+      "lat": 38.815,
+      "lon": 121.265
+    },
+    "hotel_jinzhou_city": {
+      "name": "金州城区商务酒店（样例）",
+      "lat": 39.05,
+      "lon": 121.72
+    },
+    "hotel_jinshitan_resort": {
+      "name": "金石滩度假酒店（样例）",
+      "lat": 39.073,
+      "lon": 122.015
+    },
+    "hotel_pulandian": {
+      "name": "普兰店城区酒店（样例）",
+      "lat": 39.395,
+      "lon": 121.963
+    },
+    "hotel_pulandian_hotspring": {
+      "name": "普兰店温泉度假酒店（样例）",
+      "lat": 39.42,
+      "lon": 122.05
+    },
+    "hotel_wafangdian": {
+      "name": "瓦房店中心酒店（样例）",
+      "lat": 39.626,
+      "lon": 121.98
+    },
+    "hotel_wafangdian_hotspring": {
+      "name": "瓦房店温泉酒店（样例）",
+      "lat": 39.7,
+      "lon": 122.1
+    },
+    "hotel_zhuanghe": {
+      "name": "庄河城区酒店（样例）",
+      "lat": 39.69,
+      "lon": 122.97
+    },
+    "hotel_zhuanghe_coast": {
+      "name": "庄河海滨度假酒店（样例）",
+      "lat": 39.75,
+      "lon": 123.0
+    },
+    "hotel_changhai_island": {
+      "name": "长海海岛酒店（样例）",
+      "lat": 39.275,
+      "lon": 122.59
+    },
+    "hotel_changhai_fisher": {
+      "name": "长海渔家民宿（样例）",
+      "lat": 39.28,
+      "lon": 122.6
+    },
+    "hotel_lvshun_museum": {
+      "name": "旅顺博物馆附近酒店（样例）",
+      "lat": 38.818,
+      "lon": 121.262
+    },
+    "hotel_jinzhou_station": {
+      "name": "金州站快捷酒店（样例）",
+      "lat": 39.085,
+      "lon": 121.735
+    },
+    "hotel_pulandian_station": {
+      "name": "普兰店站快捷酒店（样例）",
+      "lat": 39.39,
+      "lon": 121.96
+    },
+    "hotel_wafangdian_station": {
+      "name": "瓦房店站快捷酒店（样例）",
+      "lat": 39.625,
+      "lon": 121.975
+    },
+    "hotel_zhuanghe_station": {
+      "name": "庄河站快捷酒店（样例）",
+      "lat": 39.69,
+      "lon": 122.965
+    },
+    "hotel_changhai_port": {
+      "name": "长海码头酒店（样例）",
+      "lat": 39.27,
+      "lon": 122.585
+    }
+  },
+  "source_id": "src_transport_estimate"
+}

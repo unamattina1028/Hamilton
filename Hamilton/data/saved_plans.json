@@ -1,0 +1,3974 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-11-16T14:58:39+08:00",
+  "plans": [
+    {
+      "plan_id": "2116f6782f1c",
+      "title": "大连七日海景慢游行程",
+      "summary": "以星海广场海景酒店为据点，按片区串联必去景点，每天不超过3个景点，节奏适中不早起，兼顾看海、自然与美食，最后一天留足返程缓冲。",
+      "source": "ai",
+      "source_label": "DeepSeek AI 提议 + Python 编译校验",
+      "model": "deepseek-chat",
+      "request": {
+        "destination_id": "dalian",
+        "start_date": "2026-11-16",
+        "end_date": "2026-11-22",
+        "travelers": 2,
+        "origin_id": "beijing",
+        "budget": {
+          "amount": 5720,
+          "basis": "per_person"
+        },
+        "included_categories": [
+          "tickets",
+          "lodging",
+          "meals",
+          "local_transport",
+          "intercity"
+        ],
+        "preferences": [
+          "sea",
+          "nature",
+          "food",
+          "relaxed"
+        ],
+        "pace": "balanced",
+        "hotel_id": "hotel_seaview",
+        "dining_tier": "comfort",
+        "transport_mode": "taxi",
+        "must_visit": [
+          "laohutan",
+          "xinghai_square",
+          "bangchui_island",
+          "forest_zoo",
+          "russo_street",
+          "sunasia_ocean_world"
+        ],
+        "avoid": [
+          "lvshun_museum"
+        ],
+        "arrival_time": "09:30",
+        "departure_time": "18:00",
+        "day_start_times": {},
+        "closed_poi_ids": [],
+        "notes": "不要早起，尽量将距离近的景点或顺路的安排在同一天"
+      },
+      "days": [
+        {
+          "date": "2026-11-16",
+          "day_index": 1,
+          "theme": "抵达后星海片区轻松看海",
+          "reason": "09:30 抵达，下午从酒店附近的圣亚海洋世界开始，傍晚到星海广场看海看夜景，符合不早起、不赶路和看海偏好。",
+          "start": "09:30",
+          "end": "15:30",
+          "items": [
+            {
+              "type": "transit",
+              "from": "dalian_north",
+              "to": "hotel_seaview",
+              "from_name": "大连北站",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "09:30",
+              "end": "10:25",
+              "minutes": 55,
+              "distance_km": 16.93,
+              "fare": {
+                "amount": 50.63,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥50.63/车/次"
+              },
+              "purpose": "arrival",
+              "status": "estimated"
+            },
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "sunasia_ocean_world",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "大连圣亚海洋世界",
+              "mode": "taxi",
+              "start": "10:45",
+              "end": "10:55",
+              "minutes": 10,
+              "distance_km": 0.39,
+              "fare": {
+                "amount": 10.95,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥10.95/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "sunasia_ocean_world",
+              "name": "大连圣亚海洋世界",
+              "start": "10:55",
+              "end": "13:55",
+              "minutes": 180,
+              "status": "estimated",
+              "source_id": "src_sunasia",
+              "ticket": {
+                "amount": 190,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "场馆大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "09:00",
+                "close": "17:00",
+                "last_entry": "16:00"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "sunasia_ocean_world",
+              "to": "xinghai_square",
+              "from_name": "大连圣亚海洋世界",
+              "to_name": "星海广场",
+              "mode": "taxi",
+              "start": "13:55",
+              "end": "14:05",
+              "minutes": 10,
+              "distance_km": 0.42,
+              "fare": {
+                "amount": 11.0,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥11.00/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "xinghai_square",
+              "name": "星海广场",
+              "start": "14:05",
+              "end": "15:20",
+              "minutes": 75,
+              "status": "verified",
+              "source_id": "src_xinghai",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "xinghai_square",
+              "to": "hotel_seaview",
+              "from_name": "星海广场",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "15:20",
+              "end": "15:30",
+              "minutes": 10,
+              "distance_km": 0.33,
+              "fare": {
+                "amount": 10.8,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥10.80/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-17",
+          "day_index": 2,
+          "theme": "老虎滩与滨海路山海线",
+          "reason": "老虎滩海洋公园上午入园，下午顺路走滨海路中段看海散步，同属中山区海滨一线，节奏适中。",
+          "start": "08:45",
+          "end": "15:40",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "laohutan",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "老虎滩海洋公园",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "09:20",
+              "minutes": 35,
+              "distance_km": 9.86,
+              "fare": {
+                "amount": 33.66,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥33.66/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "laohutan",
+              "name": "老虎滩海洋公园",
+              "start": "09:20",
+              "end": "13:20",
+              "minutes": 240,
+              "status": "estimated",
+              "source_id": "src_laohutan",
+              "ticket": {
+                "amount": 220,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "公园大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:00",
+                "close": "17:00",
+                "last_entry": "16:00"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "laohutan",
+              "to": "binhai_road",
+              "from_name": "老虎滩海洋公园",
+              "to_name": "滨海路（中段）",
+              "mode": "taxi",
+              "start": "13:20",
+              "end": "13:40",
+              "minutes": 20,
+              "distance_km": 2.98,
+              "fare": {
+                "amount": 17.16,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥17.16/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "binhai_road",
+              "name": "滨海路（中段）",
+              "start": "13:40",
+              "end": "15:10",
+              "minutes": 90,
+              "status": "verified",
+              "source_id": "src_binhai_road",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "公共步道"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "binhai_road",
+              "to": "hotel_seaview",
+              "from_name": "滨海路（中段）",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "15:10",
+              "end": "15:40",
+              "minutes": 30,
+              "distance_km": 7.08,
+              "fare": {
+                "amount": 26.99,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥26.99/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-18",
+          "day_index": 3,
+          "theme": "棒棰岛自然海岸慢游",
+          "reason": "棒棰岛景区与滨海路同属中山区海岸线，安排半天慢游，留出午后自由休息时间，符合不赶路偏好。",
+          "start": "08:45",
+          "end": "12:25",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "bangchui_island",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "棒棰岛景区",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "09:35",
+              "minutes": 50,
+              "distance_km": 14.21,
+              "fare": {
+                "amount": 44.11,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥44.11/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "bangchui_island",
+              "name": "棒棰岛景区",
+              "start": "09:35",
+              "end": "11:35",
+              "minutes": 120,
+              "status": "estimated",
+              "source_id": "src_bangchui",
+              "ticket": {
+                "amount": 20,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "景区大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:00",
+                "close": "16:30",
+                "last_entry": "15:30"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "bangchui_island",
+              "to": "hotel_seaview",
+              "from_name": "棒棰岛景区",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "11:35",
+              "end": "12:25",
+              "minutes": 50,
+              "distance_km": 14.21,
+              "fare": {
+                "amount": 44.11,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥44.11/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-19",
+          "day_index": 4,
+          "theme": "森林动物园自然日",
+          "reason": "森林动物园步行量较大，单独安排一天，上午入园避开午后疲劳，满足自然与亲子偏好。",
+          "start": "08:45",
+          "end": "13:05",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "forest_zoo",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "大连森林动物园",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "09:10",
+              "minutes": 25,
+              "distance_km": 5.07,
+              "fare": {
+                "amount": 22.17,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥22.17/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "forest_zoo",
+              "name": "大连森林动物园",
+              "start": "09:10",
+              "end": "12:40",
+              "minutes": 210,
+              "status": "estimated",
+              "source_id": "src_forest_zoo",
+              "ticket": {
+                "amount": 120,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "动物园大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:30",
+                "close": "16:30",
+                "last_entry": "15:30"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "forest_zoo",
+              "to": "hotel_seaview",
+              "from_name": "大连森林动物园",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "12:40",
+              "end": "13:05",
+              "minutes": 25,
+              "distance_km": 5.07,
+              "fare": {
+                "amount": 22.17,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥22.17/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-20",
+          "day_index": 5,
+          "theme": "俄罗斯风情街人文美食",
+          "reason": "俄罗斯风情街适合下午短时拍照和顺路吃饭，商业化程度较高但轻松，契合美食与人文偏好。",
+          "start": "08:45",
+          "end": "10:45",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "russo_street",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "俄罗斯风情街",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "09:15",
+              "minutes": 30,
+              "distance_km": 7.93,
+              "fare": {
+                "amount": 29.02,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥29.02/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "russo_street",
+              "name": "俄罗斯风情街",
+              "start": "09:15",
+              "end": "10:15",
+              "minutes": 60,
+              "status": "verified",
+              "source_id": "src_russo",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "街区公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "russo_street",
+              "to": "hotel_seaview",
+              "from_name": "俄罗斯风情街",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "10:15",
+              "end": "10:45",
+              "minutes": 30,
+              "distance_km": 7.93,
+              "fare": {
+                "amount": 29.02,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥29.02/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-21",
+          "day_index": 6,
+          "theme": "东港傍晚海景收尾",
+          "reason": "东港音乐喷泉广场适合傍晚散步看海，免费且时间灵活，作为市区海景收尾，不赶路。",
+          "start": "08:45",
+          "end": "11:05",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "donggang",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "东港音乐喷泉广场",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "09:25",
+              "minutes": 40,
+              "distance_km": 11.35,
+              "fare": {
+                "amount": 37.24,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥37.24/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "donggang",
+              "name": "东港音乐喷泉广场",
+              "start": "09:25",
+              "end": "10:25",
+              "minutes": 60,
+              "status": "verified",
+              "source_id": "src_donggang",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "donggang",
+              "to": "hotel_seaview",
+              "from_name": "东港音乐喷泉广场",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "10:25",
+              "end": "11:05",
+              "minutes": 40,
+              "distance_km": 11.35,
+              "fare": {
+                "amount": 37.24,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥37.24/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-22",
+          "day_index": 7,
+          "theme": "返程前星海广场短游",
+          "reason": "18:00 离程，上午只在酒店附近星海广场短时散步，留足返程缓冲，不安排重景点。",
+          "start": "08:45",
+          "end": "11:05",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "xinghai_square",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "星海广场",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "08:55",
+              "minutes": 10,
+              "distance_km": 0.33,
+              "fare": {
+                "amount": 10.8,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥10.80/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "xinghai_square",
+              "name": "星海广场",
+              "start": "08:55",
+              "end": "10:10",
+              "minutes": 75,
+              "status": "verified",
+              "source_id": "src_xinghai",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "xinghai_square",
+              "to": "dalian_north",
+              "from_name": "星海广场",
+              "to_name": "大连北站",
+              "mode": "taxi",
+              "start": "10:10",
+              "end": "11:05",
+              "minutes": 55,
+              "distance_km": 17.14,
+              "fare": {
+                "amount": 51.13,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥51.13/车/次"
+              },
+              "purpose": "departure",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        }
+      ],
+      "costs": {
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "budget_amount": 5720.0,
+        "budget_basis": "per_person",
+        "budget_basis_label": "人均预算",
+        "budget_total": 11440.0,
+        "scope_note": "人均预算 ¥5,720.00 × 2 人 = 全团上限 ¥11,440.00",
+        "included_categories": [
+          "tickets",
+          "lodging",
+          "meals",
+          "local_transport",
+          "intercity"
+        ],
+        "included_total": 11428.2,
+        "excluded_total": 0.0,
+        "all_total": 11428.2,
+        "per_person_included": 5714.1,
+        "per_person_all": 5714.1,
+        "remaining": 11.8,
+        "shortfall": 0.0,
+        "budget_ok": true,
+        "categories": [
+          {
+            "id": "tickets",
+            "label": "景点门票",
+            "amount": 1100.0,
+            "included": true,
+            "included_amount": 1100.0
+          },
+          {
+            "id": "lodging",
+            "label": "住宿",
+            "amount": 4680.0,
+            "included": true,
+            "included_amount": 4680.0
+          },
+          {
+            "id": "meals",
+            "label": "餐饮",
+            "amount": 3200.0,
+            "included": true,
+            "included_amount": 3200.0
+          },
+          {
+            "id": "local_transport",
+            "label": "市内交通",
+            "amount": 488.2,
+            "included": true,
+            "included_amount": 488.2
+          },
+          {
+            "id": "intercity",
+            "label": "城际交通",
+            "amount": 1960.0,
+            "included": true,
+            "included_amount": 1960.0
+          }
+        ],
+        "lines": [
+          {
+            "id": "ticket_bangchui_island_5",
+            "category": "tickets",
+            "label": "棒棰岛景区门票",
+            "quantity": 2,
+            "unit_amount": 20.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 40.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_bangchui",
+            "formula": "2 人 × ¥20.00/人 × 1 次",
+            "note": [
+              "景区大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_binhai_road_4",
+            "category": "tickets",
+            "label": "滨海路（中段）门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_binhai_road",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "公共步道"
+            ]
+          },
+          {
+            "id": "ticket_donggang_8",
+            "category": "tickets",
+            "label": "东港音乐喷泉广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_donggang",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "ticket_forest_zoo_6",
+            "category": "tickets",
+            "label": "大连森林动物园门票",
+            "quantity": 2,
+            "unit_amount": 120.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 240.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_forest_zoo",
+            "formula": "2 人 × ¥120.00/人 × 1 次",
+            "note": [
+              "动物园大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_laohutan_3",
+            "category": "tickets",
+            "label": "老虎滩海洋公园门票",
+            "quantity": 2,
+            "unit_amount": 220.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 440.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_laohutan",
+            "formula": "2 人 × ¥220.00/人 × 1 次",
+            "note": [
+              "公园大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_russo_street_7",
+            "category": "tickets",
+            "label": "俄罗斯风情街门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_russo",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "街区公共区域"
+            ]
+          },
+          {
+            "id": "ticket_sunasia_ocean_world_1",
+            "category": "tickets",
+            "label": "大连圣亚海洋世界门票",
+            "quantity": 2,
+            "unit_amount": 190.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 380.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_sunasia",
+            "formula": "2 人 × ¥190.00/人 × 1 次",
+            "note": [
+              "场馆大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_xinghai_square_2",
+            "category": "tickets",
+            "label": "星海广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_xinghai",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "ticket_xinghai_square_9",
+            "category": "tickets",
+            "label": "星海广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_xinghai",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "lodging",
+            "category": "lodging",
+            "label": "星海广场海景酒店（样例）（1 间 × 6 晚）",
+            "quantity": 6,
+            "unit_amount": 780.0,
+            "unit": "per_room_per_night",
+            "charge": "per_night",
+            "amount": 4680.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_hotel_sample",
+            "formula": "1 间 × 6 晚 × ¥780.00/间/晚",
+            "note": "含早餐"
+          },
+          {
+            "id": "meal_dinner",
+            "category": "meals",
+            "label": "晚餐估算（品质体验）",
+            "quantity": 12,
+            "unit_amount": 150.0,
+            "unit": "per_person_per_meal",
+            "charge": "per_meal",
+            "amount": 1800.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_dining_sample",
+            "formula": "2 人 × 6 餐 × ¥150.00/人/餐",
+            "note": "不锁定餐厅，不含酒水"
+          },
+          {
+            "id": "meal_lunch",
+            "category": "meals",
+            "label": "午餐估算（品质体验）",
+            "quantity": 14,
+            "unit_amount": 100.0,
+            "unit": "per_person_per_meal",
+            "charge": "per_meal",
+            "amount": 1400.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_dining_sample",
+            "formula": "2 人 × 7 餐 × ¥100.00/人/餐",
+            "note": "不锁定餐厅，不含酒水"
+          },
+          {
+            "id": "transit_taxi",
+            "category": "local_transport",
+            "label": "市内交通 · 打车（17 段）",
+            "quantity": 17,
+            "unit_amount": 28.72,
+            "unit": "per_group",
+            "charge": "per_ride",
+            "amount": 488.2,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_transport_estimate",
+            "formula": "17 段合计，按人数/车次与距离估算",
+            "note": "共约 525 分钟",
+            "details": [
+              {
+                "from": "大连北站",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 55,
+                "amount": 50.63
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "大连圣亚海洋世界",
+                "minutes": 10,
+                "amount": 10.95
+              },
+              {
+                "from": "大连圣亚海洋世界",
+                "to": "星海广场",
+                "minutes": 10,
+                "amount": 11.0
+              },
+              {
+                "from": "星海广场",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 10,
+                "amount": 10.8
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "老虎滩海洋公园",
+                "minutes": 35,
+                "amount": 33.66
+              },
+              {
+                "from": "老虎滩海洋公园",
+                "to": "滨海路（中段）",
+                "minutes": 20,
+                "amount": 17.16
+              },
+              {
+                "from": "滨海路（中段）",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 30,
+                "amount": 26.99
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "棒棰岛景区",
+                "minutes": 50,
+                "amount": 44.11
+              },
+              {
+                "from": "棒棰岛景区",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 50,
+                "amount": 44.11
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "大连森林动物园",
+                "minutes": 25,
+                "amount": 22.17
+              },
+              {
+                "from": "大连森林动物园",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 25,
+                "amount": 22.17
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "俄罗斯风情街",
+                "minutes": 30,
+                "amount": 29.02
+              },
+              {
+                "from": "俄罗斯风情街",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 30,
+                "amount": 29.02
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "东港音乐喷泉广场",
+                "minutes": 40,
+                "amount": 37.24
+              },
+              {
+                "from": "东港音乐喷泉广场",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 40,
+                "amount": 37.24
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "星海广场",
+                "minutes": 10,
+                "amount": 10.8
+              },
+              {
+                "from": "星海广场",
+                "to": "大连北站",
+                "minutes": 55,
+                "amount": 51.13
+              }
+            ]
+          },
+          {
+            "id": "intercity",
+            "category": "intercity",
+            "label": "城际往返 · 北京 → 大连",
+            "quantity": 2,
+            "unit_amount": 980.0,
+            "unit": "per_person",
+            "charge": "round_trip",
+            "amount": 1960.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_intercity_sample",
+            "formula": "2 人 × ¥980.00/人（往返）",
+            "note": "大连北站"
+          }
+        ],
+        "rooms": 1,
+        "nights": 6,
+        "meal_counts": {
+          "lunch": 7,
+          "dinner": 6,
+          "breakfast": 0
+        },
+        "note": "只把用户勾选的费用类别计入预算合计；未勾选类别仍列出，便于看清总花费。"
+      },
+      "validation": {
+        "ok": true,
+        "status": "pass",
+        "status_label": "全部通过",
+        "error_count": 0,
+        "warning_count": 0,
+        "issues": [
+          {
+            "code": "pending_info",
+            "level": "info",
+            "level_label": "提示",
+            "message": "有 10 条信息需要在出行前确认。",
+            "field": "pending",
+            "suggestion": "可在方案页的“待确认”区域查看。"
+          }
+        ],
+        "checks": [
+          {
+            "id": "request_request_required",
+            "label": "关键条件",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "日期、人数、出发地、预算、偏好与限制均已提供。"
+          },
+          {
+            "id": "request_request_dates",
+            "label": "日期范围",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "2026-11-16 至 2026-11-22，共 7 天。"
+          },
+          {
+            "id": "request_request_travelers",
+            "label": "人数范围",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "2 人。"
+          },
+          {
+            "id": "request_request_budget",
+            "label": "预算口径",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "人均预算 ¥5,720，包含 5 类费用。"
+          },
+          {
+            "id": "request_request_preferences",
+            "label": "偏好与档位",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "节奏、住宿、餐饮与交通档位有效。"
+          },
+          {
+            "id": "request_request_origin",
+            "label": "出发地",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "北京，城际往返约 ¥980/人。"
+          },
+          {
+            "id": "request_request_pois",
+            "label": "必去与避开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "必去 6 个，避开 1 个，闭馆/不可用 0 个。"
+          },
+          {
+            "id": "request_request_logistics",
+            "label": "到达与离开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "到达 09:30，离开 18:00。"
+          },
+          {
+            "id": "request_request_must_availability",
+            "label": "必去可达性",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有必去景点在行程日期内至少有一天可安排。"
+          },
+          {
+            "id": "plan_schema",
+            "label": "方案结构",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "共 7 天，每天均有具体安排。"
+          },
+          {
+            "id": "plan_dates",
+            "label": "日期对应",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "行程日期与请求逐日一致。"
+          },
+          {
+            "id": "plan_time",
+            "label": "时间先后",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有安排首尾相接，没有时间重叠。"
+          },
+          {
+            "id": "plan_opening",
+            "label": "开放时间",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有景点都在开放时段内，且未超过最后入场时间。"
+          },
+          {
+            "id": "plan_transit",
+            "label": "交通衔接",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "景点之间及往返住宿/车站均有交通段，耗时满足估算。"
+          },
+          {
+            "id": "plan_logistics",
+            "label": "到达与离开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "第一天从到达时刻开始，最后一天预留了返程进站缓冲。"
+          },
+          {
+            "id": "plan_constraints",
+            "label": "必去与避开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "必去 6 个全部在行程中，避开与闭馆景点未出现。"
+          },
+          {
+            "id": "plan_pace",
+            "label": "每日节奏",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "每天景点数量符合所选节奏。"
+          },
+          {
+            "id": "plan_budget",
+            "label": "预算口径",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "纳入预算 ¥11,428.20 / 上限 ¥11,440.00，剩余 ¥11.80。"
+          },
+          {
+            "id": "plan_sources",
+            "label": "数据来源与时效",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有景点都有来源记录，行程日期在数据适用期内。"
+          },
+          {
+            "id": "plan_final",
+            "label": "综合结论",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "预算、时间、开放、交通、必去/避开与数据时效全部通过。"
+          }
+        ],
+        "unmet": [],
+        "pending": [
+          "大连圣亚海洋世界：门票价格、表演场次与预约要求需在官方渠道确认",
+          "星海广场：海边音乐喷泉是否开放以当日公告为准",
+          "老虎滩海洋公园：门票价格与场馆开放情况需出行前在官方渠道确认",
+          "老虎滩海洋公园：旺季建议提前预约",
+          "滨海路（中段）：部分路段可能因天气、施工或交通管制临时关闭",
+          "棒棰岛景区：预约方式、临时交通管制与开放范围需确认",
+          "大连森林动物园：园内索道、观光车等二次消费未计入",
+          "俄罗斯风情街：街区店铺营业时间各自不同",
+          "东港音乐喷泉广场：音乐喷泉仅在特定季节和时段开放，需当日确认",
+          "星海广场海景酒店（样例）：正面海景房数量有限，周末价格可能上浮"
+        ]
+      },
+      "ok": true,
+      "status": "draft",
+      "assumptions": [
+        "按打车优先估算市内移动，具体耗时由本地数据计算",
+        "酒店为星海广场海景酒店样例，作为片区安排依据",
+        "各景点开放时间以 availability_by_date 为准，未做实时核验",
+        "AI 只提议景点顺序；门票、住宿、餐饮、交通费用和具体时刻由 Python 根据本地数据计算。",
+        "餐饮按每日午餐/晚餐估算，不锁定具体餐厅；早餐默认由酒店包含。"
+      ],
+      "pending": [
+        "出行前确认各景点当日开放时间与是否需要预约",
+        "确认东港音乐喷泉季节性开放情况",
+        "确认 11 月海滨天气与保暖装备",
+        "确认返程交通与 18:00 离程的出发时间",
+        "大连圣亚海洋世界：门票价格、表演场次与预约要求需在官方渠道确认",
+        "星海广场：海边音乐喷泉是否开放以当日公告为准",
+        "老虎滩海洋公园：门票价格与场馆开放情况需出行前在官方渠道确认",
+        "老虎滩海洋公园：旺季建议提前预约",
+        "滨海路（中段）：部分路段可能因天气、施工或交通管制临时关闭",
+        "棒棰岛景区：预约方式、临时交通管制与开放范围需确认",
+        "大连森林动物园：园内索道、观光车等二次消费未计入",
+        "俄罗斯风情街：街区店铺营业时间各自不同",
+        "东港音乐喷泉广场：音乐喷泉仅在特定季节和时段开放，需当日确认",
+        "星海广场海景酒店（样例）：正面海景房数量有限，周末价格可能上浮",
+        "所有价格、开放时间、交通耗时与房态均为教学样例，不是实时数据。"
+      ],
+      "change_summary": "提高预算到 ¥5,720",
+      "adjustment_notice": "",
+      "change_log": [],
+      "repair_notes": [],
+      "created_at": "2026-11-16T14:58:27+08:00",
+      "data_as_of": "2026-10-01"
+    },
+    {
+      "plan_id": "624adfefda8e",
+      "title": "大连七日慢游：看海与自然",
+      "summary": "以星海广场为住宿基点，按区域分组安排必去景点，节奏适中不早起，兼顾看海、自然与美食，最后一天留足返程缓冲。",
+      "source": "ai",
+      "source_label": "DeepSeek AI 提议 + Python 编译校验",
+      "model": "deepseek-chat",
+      "request": {
+        "destination_id": "dalian",
+        "start_date": "2026-11-16",
+        "end_date": "2026-11-22",
+        "travelers": 2,
+        "origin_id": "beijing",
+        "budget": {
+          "amount": 4200.0,
+          "basis": "per_person"
+        },
+        "included_categories": [
+          "tickets",
+          "lodging",
+          "meals",
+          "local_transport",
+          "intercity"
+        ],
+        "preferences": [
+          "sea",
+          "nature",
+          "food",
+          "relaxed"
+        ],
+        "pace": "balanced",
+        "hotel_id": "hotel_comfort",
+        "dining_tier": "standard",
+        "transport_mode": "mixed",
+        "must_visit": [
+          "laohutan",
+          "xinghai_square",
+          "bangchui_island",
+          "forest_zoo",
+          "russo_street",
+          "sunasia_ocean_world"
+        ],
+        "avoid": [
+          "lvshun_museum"
+        ],
+        "arrival_time": "09:30",
+        "departure_time": "18:00",
+        "day_start_times": {},
+        "closed_poi_ids": [],
+        "notes": "不要早起，尽量将距离近的景点或顺路的安排在同一天"
+      },
+      "days": [
+        {
+          "date": "2026-11-16",
+          "day_index": 1,
+          "theme": "抵达与星海初印象",
+          "reason": "上午到达，先安顿酒店，下午在星海广场周边轻松活动，符合不赶路偏好。",
+          "start": "09:30",
+          "end": "13:05",
+          "items": [
+            {
+              "type": "transit",
+              "from": "dalian_north",
+              "to": "hotel_comfort",
+              "from_name": "大连北站",
+              "to_name": "星海广场舒适型酒店（样例）",
+              "mode": "public",
+              "start": "09:30",
+              "end": "10:50",
+              "minutes": 80,
+              "distance_km": 17.32,
+              "fare": {
+                "amount": 11.62,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥5.81/人/次"
+              },
+              "purpose": "arrival",
+              "status": "estimated"
+            },
+            {
+              "type": "transit",
+              "from": "hotel_comfort",
+              "to": "xinghai_square",
+              "from_name": "星海广场舒适型酒店（样例）",
+              "to_name": "星海广场",
+              "mode": "public",
+              "start": "11:10",
+              "end": "11:30",
+              "minutes": 20,
+              "distance_km": 0.66,
+              "fare": {
+                "amount": 4.29,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥2.15/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "xinghai_square",
+              "name": "星海广场",
+              "start": "11:30",
+              "end": "12:45",
+              "minutes": 75,
+              "status": "verified",
+              "source_id": "src_xinghai",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "xinghai_square",
+              "to": "hotel_comfort",
+              "from_name": "星海广场",
+              "to_name": "星海广场舒适型酒店（样例）",
+              "mode": "public",
+              "start": "12:45",
+              "end": "13:05",
+              "minutes": 20,
+              "distance_km": 0.66,
+              "fare": {
+                "amount": 4.29,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥2.15/人/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_comfort"
+        },
+        {
+          "date": "2026-11-17",
+          "day_index": 2,
+          "theme": "星海海洋世界",
+          "reason": "圣亚海洋世界与星海广场同区域，上午参观海洋馆，下午顺路看海散步。",
+          "start": "08:45",
+          "end": "14:00",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_comfort",
+              "to": "sunasia_ocean_world",
+              "from_name": "星海广场舒适型酒店（样例）",
+              "to_name": "大连圣亚海洋世界",
+              "mode": "public",
+              "start": "08:45",
+              "end": "09:05",
+              "minutes": 20,
+              "distance_km": 0.65,
+              "fare": {
+                "amount": 4.29,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥2.14/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "sunasia_ocean_world",
+              "name": "大连圣亚海洋世界",
+              "start": "09:05",
+              "end": "12:05",
+              "minutes": 180,
+              "status": "estimated",
+              "source_id": "src_sunasia",
+              "ticket": {
+                "amount": 190,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "场馆大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "09:00",
+                "close": "17:00",
+                "last_entry": "16:00"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "sunasia_ocean_world",
+              "to": "xinghai_square",
+              "from_name": "大连圣亚海洋世界",
+              "to_name": "星海广场",
+              "mode": "public",
+              "start": "12:05",
+              "end": "12:25",
+              "minutes": 20,
+              "distance_km": 0.43,
+              "fare": {
+                "amount": 4.19,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥2.10/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "xinghai_square",
+              "name": "星海广场",
+              "start": "12:25",
+              "end": "13:40",
+              "minutes": 75,
+              "status": "verified",
+              "source_id": "src_xinghai",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "xinghai_square",
+              "to": "hotel_comfort",
+              "from_name": "星海广场",
+              "to_name": "星海广场舒适型酒店（样例）",
+              "mode": "public",
+              "start": "13:40",
+              "end": "14:00",
+              "minutes": 20,
+              "distance_km": 0.66,
+              "fare": {
+                "amount": 4.29,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥2.15/人/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_comfort"
+        },
+        {
+          "date": "2026-11-18",
+          "day_index": 3,
+          "theme": "老虎滩与滨海路",
+          "reason": "老虎滩海洋公园与滨海路中段同属中山区海滨，上午主题公园，傍晚步道看海。",
+          "start": "08:45",
+          "end": "16:25",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_comfort",
+              "to": "laohutan",
+              "from_name": "星海广场舒适型酒店（样例）",
+              "to_name": "老虎滩海洋公园",
+              "mode": "public",
+              "start": "08:45",
+              "end": "09:40",
+              "minutes": 55,
+              "distance_km": 10.03,
+              "fare": {
+                "amount": 8.42,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥4.21/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "laohutan",
+              "name": "老虎滩海洋公园",
+              "start": "09:40",
+              "end": "13:40",
+              "minutes": 240,
+              "status": "estimated",
+              "source_id": "src_laohutan",
+              "ticket": {
+                "amount": 220,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "公园大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:00",
+                "close": "17:00",
+                "last_entry": "16:00"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "laohutan",
+              "to": "binhai_road",
+              "from_name": "老虎滩海洋公园",
+              "to_name": "滨海路（中段）",
+              "mode": "public",
+              "start": "13:40",
+              "end": "14:10",
+              "minutes": 30,
+              "distance_km": 3.1,
+              "fare": {
+                "amount": 5.36,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥2.68/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "binhai_road",
+              "name": "滨海路（中段）",
+              "start": "14:10",
+              "end": "15:40",
+              "minutes": 90,
+              "status": "verified",
+              "source_id": "src_binhai_road",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "公共步道"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "binhai_road",
+              "to": "hotel_comfort",
+              "from_name": "滨海路（中段）",
+              "to_name": "星海广场舒适型酒店（样例）",
+              "mode": "public",
+              "start": "15:40",
+              "end": "16:25",
+              "minutes": 45,
+              "distance_km": 7.19,
+              "fare": {
+                "amount": 7.16,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥3.58/人/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_comfort"
+        },
+        {
+          "date": "2026-11-19",
+          "day_index": 4,
+          "theme": "棒棰岛慢行",
+          "reason": "棒棰岛景区节奏慢，适合看海拍照，单独安排一天避免赶路。",
+          "start": "08:45",
+          "end": "13:05",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_comfort",
+              "to": "bangchui_island",
+              "from_name": "星海广场舒适型酒店（样例）",
+              "to_name": "棒棰岛景区",
+              "mode": "public",
+              "start": "08:45",
+              "end": "09:55",
+              "minutes": 70,
+              "distance_km": 14.52,
+              "fare": {
+                "amount": 10.39,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥5.20/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "bangchui_island",
+              "name": "棒棰岛景区",
+              "start": "09:55",
+              "end": "11:55",
+              "minutes": 120,
+              "status": "estimated",
+              "source_id": "src_bangchui",
+              "ticket": {
+                "amount": 20,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "景区大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:00",
+                "close": "16:30",
+                "last_entry": "15:30"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "bangchui_island",
+              "to": "hotel_comfort",
+              "from_name": "棒棰岛景区",
+              "to_name": "星海广场舒适型酒店（样例）",
+              "mode": "public",
+              "start": "11:55",
+              "end": "13:05",
+              "minutes": 70,
+              "distance_km": 14.52,
+              "fare": {
+                "amount": 10.39,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥5.20/人/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_comfort"
+        },
+        {
+          "date": "2026-11-20",
+          "day_index": 5,
+          "theme": "森林动物园",
+          "reason": "动物园步行量大，单独安排一天，上午入园更从容。",
+          "start": "08:45",
+          "end": "13:25",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_comfort",
+              "to": "forest_zoo",
+              "from_name": "星海广场舒适型酒店（样例）",
+              "to_name": "大连森林动物园",
+              "mode": "public",
+              "start": "08:45",
+              "end": "09:20",
+              "minutes": 35,
+              "distance_km": 5.17,
+              "fare": {
+                "amount": 6.27,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥3.14/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "forest_zoo",
+              "name": "大连森林动物园",
+              "start": "09:20",
+              "end": "12:50",
+              "minutes": 210,
+              "status": "estimated",
+              "source_id": "src_forest_zoo",
+              "ticket": {
+                "amount": 120,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "动物园大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:30",
+                "close": "16:30",
+                "last_entry": "15:30"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "forest_zoo",
+              "to": "hotel_comfort",
+              "from_name": "大连森林动物园",
+              "to_name": "星海广场舒适型酒店（样例）",
+              "mode": "public",
+              "start": "12:50",
+              "end": "13:25",
+              "minutes": 35,
+              "distance_km": 5.17,
+              "fare": {
+                "amount": 6.27,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥3.14/人/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_comfort"
+        },
+        {
+          "date": "2026-11-21",
+          "day_index": 6,
+          "theme": "俄罗斯风情街与东港",
+          "reason": "风情街适合拍照和美食，傍晚到东港广场看海散步，同属市区顺路。",
+          "start": "08:45",
+          "end": "13:00",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_comfort",
+              "to": "russo_street",
+              "from_name": "星海广场舒适型酒店（样例）",
+              "to_name": "俄罗斯风情街",
+              "mode": "public",
+              "start": "08:45",
+              "end": "09:30",
+              "minutes": 45,
+              "distance_km": 7.91,
+              "fare": {
+                "amount": 7.48,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥3.74/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "russo_street",
+              "name": "俄罗斯风情街",
+              "start": "09:30",
+              "end": "10:30",
+              "minutes": 60,
+              "status": "verified",
+              "source_id": "src_russo",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "街区公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "russo_street",
+              "to": "donggang",
+              "from_name": "俄罗斯风情街",
+              "to_name": "东港音乐喷泉广场",
+              "mode": "public",
+              "start": "10:30",
+              "end": "11:00",
+              "minutes": 30,
+              "distance_km": 3.86,
+              "fare": {
+                "amount": 5.7,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥2.85/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "donggang",
+              "name": "东港音乐喷泉广场",
+              "start": "11:00",
+              "end": "12:00",
+              "minutes": 60,
+              "status": "verified",
+              "source_id": "src_donggang",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "donggang",
+              "to": "hotel_comfort",
+              "from_name": "东港音乐喷泉广场",
+              "to_name": "星海广场舒适型酒店（样例）",
+              "mode": "public",
+              "start": "12:00",
+              "end": "13:00",
+              "minutes": 60,
+              "distance_km": 11.47,
+              "fare": {
+                "amount": 9.05,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥4.52/人/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_comfort"
+        },
+        {
+          "date": "2026-11-22",
+          "day_index": 7,
+          "theme": "返程前轻松收尾",
+          "reason": "傍晚离开，上午安排室内博物馆受天气影响小，留足返程缓冲。",
+          "start": "08:45",
+          "end": "11:55",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_comfort",
+              "to": "dalian_museum",
+              "from_name": "星海广场舒适型酒店（样例）",
+              "to_name": "大连博物馆",
+              "mode": "public",
+              "start": "08:45",
+              "end": "09:25",
+              "minutes": 40,
+              "distance_km": 5.82,
+              "fare": {
+                "amount": 6.56,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥3.28/人/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "dalian_museum",
+              "name": "大连博物馆",
+              "start": "09:25",
+              "end": "10:55",
+              "minutes": 90,
+              "status": "verified",
+              "source_id": "src_dalian_museum",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "基本陈列"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "09:00",
+                "close": "16:30",
+                "last_entry": "16:00"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "dalian_museum",
+              "to": "dalian_north",
+              "from_name": "大连博物馆",
+              "to_name": "大连北站",
+              "mode": "public",
+              "start": "10:55",
+              "end": "11:55",
+              "minutes": 60,
+              "distance_km": 12.06,
+              "fare": {
+                "amount": 9.3,
+                "unit": "per_person",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "2 人 × ¥4.65/人/次"
+              },
+              "purpose": "departure",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_comfort"
+        }
+      ],
+      "costs": {
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "budget_amount": 4200.0,
+        "budget_basis": "per_person",
+        "budget_basis_label": "人均预算",
+        "budget_total": 8400.0,
+        "scope_note": "人均预算 ¥4,200.00 × 2 人 = 全团上限 ¥8,400.00",
+        "included_categories": [
+          "tickets",
+          "lodging",
+          "meals",
+          "local_transport",
+          "intercity"
+        ],
+        "included_total": 7935.32,
+        "excluded_total": 0.0,
+        "all_total": 7935.32,
+        "per_person_included": 3967.66,
+        "per_person_all": 3967.66,
+        "remaining": 464.68,
+        "shortfall": 0.0,
+        "budget_ok": true,
+        "categories": [
+          {
+            "id": "tickets",
+            "label": "景点门票",
+            "amount": 1100.0,
+            "included": true,
+            "included_amount": 1100.0
+          },
+          {
+            "id": "lodging",
+            "label": "住宿",
+            "amount": 2700.0,
+            "included": true,
+            "included_amount": 2700.0
+          },
+          {
+            "id": "meals",
+            "label": "餐饮",
+            "amount": 2050.0,
+            "included": true,
+            "included_amount": 2050.0
+          },
+          {
+            "id": "local_transport",
+            "label": "市内交通",
+            "amount": 125.32,
+            "included": true,
+            "included_amount": 125.32
+          },
+          {
+            "id": "intercity",
+            "label": "城际交通",
+            "amount": 1960.0,
+            "included": true,
+            "included_amount": 1960.0
+          }
+        ],
+        "lines": [
+          {
+            "id": "ticket_bangchui_island_6",
+            "category": "tickets",
+            "label": "棒棰岛景区门票",
+            "quantity": 2,
+            "unit_amount": 20.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 40.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_bangchui",
+            "formula": "2 人 × ¥20.00/人 × 1 次",
+            "note": [
+              "景区大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_binhai_road_5",
+            "category": "tickets",
+            "label": "滨海路（中段）门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_binhai_road",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "公共步道"
+            ]
+          },
+          {
+            "id": "ticket_dalian_museum_10",
+            "category": "tickets",
+            "label": "大连博物馆门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_dalian_museum",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "基本陈列"
+            ]
+          },
+          {
+            "id": "ticket_donggang_9",
+            "category": "tickets",
+            "label": "东港音乐喷泉广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_donggang",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "ticket_forest_zoo_7",
+            "category": "tickets",
+            "label": "大连森林动物园门票",
+            "quantity": 2,
+            "unit_amount": 120.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 240.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_forest_zoo",
+            "formula": "2 人 × ¥120.00/人 × 1 次",
+            "note": [
+              "动物园大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_laohutan_4",
+            "category": "tickets",
+            "label": "老虎滩海洋公园门票",
+            "quantity": 2,
+            "unit_amount": 220.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 440.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_laohutan",
+            "formula": "2 人 × ¥220.00/人 × 1 次",
+            "note": [
+              "公园大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_russo_street_8",
+            "category": "tickets",
+            "label": "俄罗斯风情街门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_russo",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "街区公共区域"
+            ]
+          },
+          {
+            "id": "ticket_sunasia_ocean_world_2",
+            "category": "tickets",
+            "label": "大连圣亚海洋世界门票",
+            "quantity": 2,
+            "unit_amount": 190.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 380.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_sunasia",
+            "formula": "2 人 × ¥190.00/人 × 1 次",
+            "note": [
+              "场馆大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_xinghai_square_1",
+            "category": "tickets",
+            "label": "星海广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_xinghai",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "ticket_xinghai_square_3",
+            "category": "tickets",
+            "label": "星海广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_xinghai",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "lodging",
+            "category": "lodging",
+            "label": "星海广场舒适型酒店（样例）（1 间 × 6 晚）",
+            "quantity": 6,
+            "unit_amount": 450.0,
+            "unit": "per_room_per_night",
+            "charge": "per_night",
+            "amount": 2700.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_hotel_sample",
+            "formula": "1 间 × 6 晚 × ¥450.00/间/晚",
+            "note": "含早餐"
+          },
+          {
+            "id": "meal_dinner",
+            "category": "meals",
+            "label": "晚餐估算（本地风味）",
+            "quantity": 12,
+            "unit_amount": 95.0,
+            "unit": "per_person_per_meal",
+            "charge": "per_meal",
+            "amount": 1140.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_dining_sample",
+            "formula": "2 人 × 6 餐 × ¥95.00/人/餐",
+            "note": "不锁定餐厅，不含酒水"
+          },
+          {
+            "id": "meal_lunch",
+            "category": "meals",
+            "label": "午餐估算（本地风味）",
+            "quantity": 14,
+            "unit_amount": 65.0,
+            "unit": "per_person_per_meal",
+            "charge": "per_meal",
+            "amount": 910.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_dining_sample",
+            "formula": "2 人 × 7 餐 × ¥65.00/人/餐",
+            "note": "不锁定餐厅，不含酒水"
+          },
+          {
+            "id": "transit_public",
+            "category": "local_transport",
+            "label": "市内交通 · 公共交通（18 段）",
+            "quantity": 18,
+            "unit_amount": 6.96,
+            "unit": "per_person",
+            "charge": "per_ride",
+            "amount": 125.32,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_transport_estimate",
+            "formula": "18 段合计，按人数/车次与距离估算",
+            "note": "共约 755 分钟",
+            "details": [
+              {
+                "from": "大连北站",
+                "to": "星海广场舒适型酒店（样例）",
+                "minutes": 80,
+                "amount": 11.62
+              },
+              {
+                "from": "星海广场舒适型酒店（样例）",
+                "to": "星海广场",
+                "minutes": 20,
+                "amount": 4.29
+              },
+              {
+                "from": "星海广场",
+                "to": "星海广场舒适型酒店（样例）",
+                "minutes": 20,
+                "amount": 4.29
+              },
+              {
+                "from": "星海广场舒适型酒店（样例）",
+                "to": "大连圣亚海洋世界",
+                "minutes": 20,
+                "amount": 4.29
+              },
+              {
+                "from": "大连圣亚海洋世界",
+                "to": "星海广场",
+                "minutes": 20,
+                "amount": 4.19
+              },
+              {
+                "from": "星海广场",
+                "to": "星海广场舒适型酒店（样例）",
+                "minutes": 20,
+                "amount": 4.29
+              },
+              {
+                "from": "星海广场舒适型酒店（样例）",
+                "to": "老虎滩海洋公园",
+                "minutes": 55,
+                "amount": 8.42
+              },
+              {
+                "from": "老虎滩海洋公园",
+                "to": "滨海路（中段）",
+                "minutes": 30,
+                "amount": 5.36
+              },
+              {
+                "from": "滨海路（中段）",
+                "to": "星海广场舒适型酒店（样例）",
+                "minutes": 45,
+                "amount": 7.16
+              },
+              {
+                "from": "星海广场舒适型酒店（样例）",
+                "to": "棒棰岛景区",
+                "minutes": 70,
+                "amount": 10.39
+              },
+              {
+                "from": "棒棰岛景区",
+                "to": "星海广场舒适型酒店（样例）",
+                "minutes": 70,
+                "amount": 10.39
+              },
+              {
+                "from": "星海广场舒适型酒店（样例）",
+                "to": "大连森林动物园",
+                "minutes": 35,
+                "amount": 6.27
+              },
+              {
+                "from": "大连森林动物园",
+                "to": "星海广场舒适型酒店（样例）",
+                "minutes": 35,
+                "amount": 6.27
+              },
+              {
+                "from": "星海广场舒适型酒店（样例）",
+                "to": "俄罗斯风情街",
+                "minutes": 45,
+                "amount": 7.48
+              },
+              {
+                "from": "俄罗斯风情街",
+                "to": "东港音乐喷泉广场",
+                "minutes": 30,
+                "amount": 5.7
+              },
+              {
+                "from": "东港音乐喷泉广场",
+                "to": "星海广场舒适型酒店（样例）",
+                "minutes": 60,
+                "amount": 9.05
+              },
+              {
+                "from": "星海广场舒适型酒店（样例）",
+                "to": "大连博物馆",
+                "minutes": 40,
+                "amount": 6.56
+              },
+              {
+                "from": "大连博物馆",
+                "to": "大连北站",
+                "minutes": 60,
+                "amount": 9.3
+              }
+            ]
+          },
+          {
+            "id": "intercity",
+            "category": "intercity",
+            "label": "城际往返 · 北京 → 大连",
+            "quantity": 2,
+            "unit_amount": 980.0,
+            "unit": "per_person",
+            "charge": "round_trip",
+            "amount": 1960.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_intercity_sample",
+            "formula": "2 人 × ¥980.00/人（往返）",
+            "note": "大连北站"
+          }
+        ],
+        "rooms": 1,
+        "nights": 6,
+        "meal_counts": {
+          "lunch": 7,
+          "dinner": 6,
+          "breakfast": 0
+        },
+        "note": "只把用户勾选的费用类别计入预算合计；未勾选类别仍列出，便于看清总花费。"
+      },
+      "validation": {
+        "ok": true,
+        "status": "pass",
+        "status_label": "全部通过",
+        "error_count": 0,
+        "warning_count": 0,
+        "issues": [
+          {
+            "code": "pending_info",
+            "level": "info",
+            "level_label": "提示",
+            "message": "有 11 条信息需要在出行前确认。",
+            "field": "pending",
+            "suggestion": "可在方案页的“待确认”区域查看。"
+          }
+        ],
+        "checks": [
+          {
+            "id": "request_request_required",
+            "label": "关键条件",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "日期、人数、出发地、预算、偏好与限制均已提供。"
+          },
+          {
+            "id": "request_request_dates",
+            "label": "日期范围",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "2026-11-16 至 2026-11-22，共 7 天。"
+          },
+          {
+            "id": "request_request_travelers",
+            "label": "人数范围",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "2 人。"
+          },
+          {
+            "id": "request_request_budget",
+            "label": "预算口径",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "人均预算 ¥4,200，包含 5 类费用。"
+          },
+          {
+            "id": "request_request_preferences",
+            "label": "偏好与档位",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "节奏、住宿、餐饮与交通档位有效。"
+          },
+          {
+            "id": "request_request_origin",
+            "label": "出发地",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "北京，城际往返约 ¥980/人。"
+          },
+          {
+            "id": "request_request_pois",
+            "label": "必去与避开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "必去 6 个，避开 1 个，闭馆/不可用 0 个。"
+          },
+          {
+            "id": "request_request_logistics",
+            "label": "到达与离开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "到达 09:30，离开 18:00。"
+          },
+          {
+            "id": "request_request_must_availability",
+            "label": "必去可达性",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有必去景点在行程日期内至少有一天可安排。"
+          },
+          {
+            "id": "plan_schema",
+            "label": "方案结构",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "共 7 天，每天均有具体安排。"
+          },
+          {
+            "id": "plan_dates",
+            "label": "日期对应",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "行程日期与请求逐日一致。"
+          },
+          {
+            "id": "plan_time",
+            "label": "时间先后",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有安排首尾相接，没有时间重叠。"
+          },
+          {
+            "id": "plan_opening",
+            "label": "开放时间",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有景点都在开放时段内，且未超过最后入场时间。"
+          },
+          {
+            "id": "plan_transit",
+            "label": "交通衔接",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "景点之间及往返住宿/车站均有交通段，耗时满足估算。"
+          },
+          {
+            "id": "plan_logistics",
+            "label": "到达与离开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "第一天从到达时刻开始，最后一天预留了返程进站缓冲。"
+          },
+          {
+            "id": "plan_constraints",
+            "label": "必去与避开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "必去 6 个全部在行程中，避开与闭馆景点未出现。"
+          },
+          {
+            "id": "plan_pace",
+            "label": "每日节奏",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "每天景点数量符合所选节奏。"
+          },
+          {
+            "id": "plan_budget",
+            "label": "预算口径",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "纳入预算 ¥7,935.32 / 上限 ¥8,400.00，剩余 ¥464.68。"
+          },
+          {
+            "id": "plan_sources",
+            "label": "数据来源与时效",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有景点都有来源记录，行程日期在数据适用期内。"
+          },
+          {
+            "id": "plan_final",
+            "label": "综合结论",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "预算、时间、开放、交通、必去/避开与数据时效全部通过。"
+          }
+        ],
+        "unmet": [],
+        "pending": [
+          "星海广场：海边音乐喷泉是否开放以当日公告为准",
+          "大连圣亚海洋世界：门票价格、表演场次与预约要求需在官方渠道确认",
+          "老虎滩海洋公园：门票价格与场馆开放情况需出行前在官方渠道确认",
+          "老虎滩海洋公园：旺季建议提前预约",
+          "滨海路（中段）：部分路段可能因天气、施工或交通管制临时关闭",
+          "棒棰岛景区：预约方式、临时交通管制与开放范围需确认",
+          "大连森林动物园：园内索道、观光车等二次消费未计入",
+          "俄罗斯风情街：街区店铺营业时间各自不同",
+          "东港音乐喷泉广场：音乐喷泉仅在特定季节和时段开放，需当日确认",
+          "大连博物馆：预约要求与临展安排需确认",
+          "星海广场舒适型酒店（样例）：海景房、加床与周末溢价未计入"
+        ]
+      },
+      "ok": true,
+      "status": "draft",
+      "assumptions": [
+        "住宿按星海广场舒适型酒店样例安排，景点按区域就近分组",
+        "每天出发时间不早于上午九点半，符合不早起要求",
+        "金石滩距离市区较远，本次未纳入以保持慢节奏",
+        "AI 只提议景点顺序；门票、住宿、餐饮、交通费用和具体时刻由 Python 根据本地数据计算。",
+        "餐饮按每日午餐/晚餐估算，不锁定具体餐厅；早餐默认由酒店包含。"
+      ],
+      "pending": [
+        "各景点开放时间与门票价格需出行前在官方渠道确认",
+        "东港音乐喷泉为季节性开放，需确认当日是否开放",
+        "博物馆周一闭馆，需确认11月22日实际开放情况",
+        "城际交通班次与市内交通耗时需出行前核实",
+        "星海广场：海边音乐喷泉是否开放以当日公告为准",
+        "大连圣亚海洋世界：门票价格、表演场次与预约要求需在官方渠道确认",
+        "老虎滩海洋公园：门票价格与场馆开放情况需出行前在官方渠道确认",
+        "老虎滩海洋公园：旺季建议提前预约",
+        "滨海路（中段）：部分路段可能因天气、施工或交通管制临时关闭",
+        "棒棰岛景区：预约方式、临时交通管制与开放范围需确认",
+        "大连森林动物园：园内索道、观光车等二次消费未计入",
+        "俄罗斯风情街：街区店铺营业时间各自不同",
+        "东港音乐喷泉广场：音乐喷泉仅在特定季节和时段开放，需当日确认",
+        "大连博物馆：预约要求与临展安排需确认",
+        "星海广场舒适型酒店（样例）：海景房、加床与周末溢价未计入",
+        "所有价格、开放时间、交通耗时与房态均为教学样例，不是实时数据。"
+      ],
+      "change_summary": "",
+      "adjustment_notice": "",
+      "change_log": [],
+      "repair_notes": [],
+      "created_at": "2026-11-16T14:57:00+08:00",
+      "data_as_of": "2026-10-01"
+    },
+    {
+      "plan_id": "605511d68e04",
+      "title": "大连六日慢游看海计划",
+      "summary": "以看海、自然与美食为主线，六天节奏适中不赶路；必去景点全部覆盖，博物馆安排在非闭馆日，最后一天留足返程缓冲。",
+      "source": "ai",
+      "source_label": "DeepSeek AI 提议 + Python 编译校验",
+      "model": "deepseek-chat",
+      "request": {
+        "destination_id": "dalian",
+        "start_date": "2026-11-21",
+        "end_date": "2026-11-26",
+        "travelers": 2,
+        "origin_id": "beijing",
+        "budget": {
+          "amount": 4940,
+          "basis": "per_person"
+        },
+        "included_categories": [
+          "tickets",
+          "lodging",
+          "meals",
+          "local_transport",
+          "intercity"
+        ],
+        "preferences": [
+          "sea",
+          "nature",
+          "food",
+          "relaxed"
+        ],
+        "pace": "balanced",
+        "hotel_id": "hotel_seaview",
+        "dining_tier": "comfort",
+        "transport_mode": "taxi",
+        "must_visit": [
+          "laohutan",
+          "xinghai_square",
+          "bangchui_island",
+          "russo_street",
+          "dalian_museum",
+          "donggang",
+          "jinshitan_geopark"
+        ],
+        "avoid": [
+          "lvshun_museum"
+        ],
+        "arrival_time": "09:30",
+        "departure_time": "18:00",
+        "day_start_times": {},
+        "closed_poi_ids": [],
+        "notes": "不想赶路，希望每天晚上留一点海边散步时间。"
+      },
+      "days": [
+        {
+          "date": "2026-11-21",
+          "day_index": 1,
+          "theme": "抵达日·星海落脚慢看海",
+          "reason": "09:30 到达，首日只安排星海广场，步行可达酒店，傍晚看海散步，符合不赶路和每晚海边散步的偏好。",
+          "start": "09:30",
+          "end": "12:20",
+          "items": [
+            {
+              "type": "transit",
+              "from": "dalian_north",
+              "to": "hotel_seaview",
+              "from_name": "大连北站",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "09:30",
+              "end": "10:25",
+              "minutes": 55,
+              "distance_km": 16.93,
+              "fare": {
+                "amount": 50.63,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥50.63/车/次"
+              },
+              "purpose": "arrival",
+              "status": "estimated"
+            },
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "xinghai_square",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "星海广场",
+              "mode": "taxi",
+              "start": "10:45",
+              "end": "10:55",
+              "minutes": 10,
+              "distance_km": 0.33,
+              "fare": {
+                "amount": 10.8,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥10.80/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "xinghai_square",
+              "name": "星海广场",
+              "start": "10:55",
+              "end": "12:10",
+              "minutes": 75,
+              "status": "verified",
+              "source_id": "src_xinghai",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "xinghai_square",
+              "to": "hotel_seaview",
+              "from_name": "星海广场",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "12:10",
+              "end": "12:20",
+              "minutes": 10,
+              "distance_km": 0.33,
+              "fare": {
+                "amount": 10.8,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥10.80/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-22",
+          "day_index": 2,
+          "theme": "老虎滩与棒棰岛海滨日",
+          "reason": "老虎滩海洋公园上午游玩，下午顺路去棒棰岛景区，同属中山区海滨，看海与自然兼顾，节奏适中。",
+          "start": "08:45",
+          "end": "16:35",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "laohutan",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "老虎滩海洋公园",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "09:20",
+              "minutes": 35,
+              "distance_km": 9.86,
+              "fare": {
+                "amount": 33.66,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥33.66/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "laohutan",
+              "name": "老虎滩海洋公园",
+              "start": "09:20",
+              "end": "13:20",
+              "minutes": 240,
+              "status": "estimated",
+              "source_id": "src_laohutan",
+              "ticket": {
+                "amount": 220,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "公园大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:00",
+                "close": "17:00",
+                "last_entry": "16:00"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "laohutan",
+              "to": "bangchui_island",
+              "from_name": "老虎滩海洋公园",
+              "to_name": "棒棰岛景区",
+              "mode": "taxi",
+              "start": "13:20",
+              "end": "13:45",
+              "minutes": 25,
+              "distance_km": 4.64,
+              "fare": {
+                "amount": 21.13,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥21.13/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "bangchui_island",
+              "name": "棒棰岛景区",
+              "start": "13:45",
+              "end": "15:45",
+              "minutes": 120,
+              "status": "estimated",
+              "source_id": "src_bangchui",
+              "ticket": {
+                "amount": 20,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "景区大门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:00",
+                "close": "16:30",
+                "last_entry": "15:30"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "bangchui_island",
+              "to": "hotel_seaview",
+              "from_name": "棒棰岛景区",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "15:45",
+              "end": "16:35",
+              "minutes": 50,
+              "distance_km": 14.21,
+              "fare": {
+                "amount": 44.11,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥44.11/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-23",
+          "day_index": 3,
+          "theme": "金石滩地质公园远郊日",
+          "reason": "金石滩距离市区较远，单独安排一天，上午出发看海蚀地貌，当天博物馆闭馆正好避开室内行程。",
+          "start": "08:45",
+          "end": "16:55",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "jinshitan_geopark",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "金石滩滨海国家地质公园",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "11:20",
+              "minutes": 155,
+              "distance_km": 55.4,
+              "fare": {
+                "amount": 142.95,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥142.95/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "jinshitan_geopark",
+              "name": "金石滩滨海国家地质公园",
+              "start": "11:20",
+              "end": "14:20",
+              "minutes": 180,
+              "status": "estimated",
+              "source_id": "src_jinshitan",
+              "ticket": {
+                "amount": 70,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "核心景区门票（教学样例）"
+                ],
+                "verification": "estimated"
+              },
+              "opening": {
+                "open": "08:30",
+                "close": "16:30",
+                "last_entry": "15:30"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "jinshitan_geopark",
+              "to": "hotel_seaview",
+              "from_name": "金石滩滨海国家地质公园",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "14:20",
+              "end": "16:55",
+              "minutes": 155,
+              "distance_km": 55.4,
+              "fare": {
+                "amount": 142.95,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥142.95/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-24",
+          "day_index": 4,
+          "theme": "博物馆与俄罗斯风情街人文日",
+          "reason": "大连博物馆下午参观，之后顺路去俄罗斯风情街拍照和吃饭，室内外结合，受天气影响小。",
+          "start": "08:45",
+          "end": "12:30",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "dalian_museum",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "大连博物馆",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "09:10",
+              "minutes": 25,
+              "distance_km": 5.91,
+              "fare": {
+                "amount": 24.18,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥24.18/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "dalian_museum",
+              "name": "大连博物馆",
+              "start": "09:10",
+              "end": "10:40",
+              "minutes": 90,
+              "status": "verified",
+              "source_id": "src_dalian_museum",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "基本陈列"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "09:00",
+                "close": "16:30",
+                "last_entry": "16:00"
+              }
+            },
+            {
+              "type": "transit",
+              "from": "dalian_museum",
+              "to": "russo_street",
+              "from_name": "大连博物馆",
+              "to_name": "俄罗斯风情街",
+              "mode": "taxi",
+              "start": "10:40",
+              "end": "11:00",
+              "minutes": 20,
+              "distance_km": 2.86,
+              "fare": {
+                "amount": 16.86,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥16.86/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "russo_street",
+              "name": "俄罗斯风情街",
+              "start": "11:00",
+              "end": "12:00",
+              "minutes": 60,
+              "status": "verified",
+              "source_id": "src_russo",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "街区公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "russo_street",
+              "to": "hotel_seaview",
+              "from_name": "俄罗斯风情街",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "12:00",
+              "end": "12:30",
+              "minutes": 30,
+              "distance_km": 7.93,
+              "fare": {
+                "amount": 29.02,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥29.02/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-25",
+          "day_index": 5,
+          "theme": "东港海滨与滨海路散步日",
+          "reason": "傍晚东港音乐喷泉广场看海散步，再沿滨海路中段慢走，免费且时间灵活，留足海边散步时间。",
+          "start": "08:45",
+          "end": "13:00",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "donggang",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "东港音乐喷泉广场",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "09:25",
+              "minutes": 40,
+              "distance_km": 11.35,
+              "fare": {
+                "amount": 37.24,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥37.24/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "donggang",
+              "name": "东港音乐喷泉广场",
+              "start": "09:25",
+              "end": "10:25",
+              "minutes": 60,
+              "status": "verified",
+              "source_id": "src_donggang",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "donggang",
+              "to": "binhai_road",
+              "from_name": "东港音乐喷泉广场",
+              "to_name": "滨海路（中段）",
+              "mode": "taxi",
+              "start": "10:25",
+              "end": "11:00",
+              "minutes": 35,
+              "distance_km": 8.43,
+              "fare": {
+                "amount": 30.23,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥30.23/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "binhai_road",
+              "name": "滨海路（中段）",
+              "start": "11:00",
+              "end": "12:30",
+              "minutes": 90,
+              "status": "verified",
+              "source_id": "src_binhai_road",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "公共步道"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "binhai_road",
+              "to": "hotel_seaview",
+              "from_name": "滨海路（中段）",
+              "to_name": "星海广场海景酒店（样例）",
+              "mode": "taxi",
+              "start": "12:30",
+              "end": "13:00",
+              "minutes": 30,
+              "distance_km": 7.08,
+              "fare": {
+                "amount": 26.99,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥26.99/车/次"
+              },
+              "purpose": "return",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        },
+        {
+          "date": "2026-11-26",
+          "day_index": 6,
+          "theme": "返程日·星海周边轻松收尾",
+          "reason": "18:00 返程，最后半天只安排星海广场轻松散步，不安排重景点，留足退房和去车站机场的缓冲。",
+          "start": "08:45",
+          "end": "11:05",
+          "items": [
+            {
+              "type": "transit",
+              "from": "hotel_seaview",
+              "to": "xinghai_square",
+              "from_name": "星海广场海景酒店（样例）",
+              "to_name": "星海广场",
+              "mode": "taxi",
+              "start": "08:45",
+              "end": "08:55",
+              "minutes": 10,
+              "distance_km": 0.33,
+              "fare": {
+                "amount": 10.8,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥10.80/车/次"
+              },
+              "purpose": "between",
+              "status": "estimated"
+            },
+            {
+              "type": "attraction",
+              "poi_id": "xinghai_square",
+              "name": "星海广场",
+              "start": "08:55",
+              "end": "10:10",
+              "minutes": 75,
+              "status": "verified",
+              "source_id": "src_xinghai",
+              "ticket": {
+                "amount": 0,
+                "unit": "per_person",
+                "charge": "per_visit",
+                "includes": [
+                  "广场公共区域"
+                ],
+                "verification": "verified"
+              },
+              "opening": {
+                "open": "00:00",
+                "close": "24:00",
+                "last_entry": null
+              }
+            },
+            {
+              "type": "transit",
+              "from": "xinghai_square",
+              "to": "dalian_north",
+              "from_name": "星海广场",
+              "to_name": "大连北站",
+              "mode": "taxi",
+              "start": "10:10",
+              "end": "11:05",
+              "minutes": 55,
+              "distance_km": 17.14,
+              "fare": {
+                "amount": 51.13,
+                "unit": "per_group",
+                "charge": "per_ride",
+                "vehicles": 1,
+                "formula": "1 车 × ¥51.13/车/次"
+              },
+              "purpose": "departure",
+              "status": "estimated"
+            }
+          ],
+          "hotel_id": "hotel_seaview"
+        }
+      ],
+      "costs": {
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "budget_amount": 4940.0,
+        "budget_basis": "per_person",
+        "budget_basis_label": "人均预算",
+        "budget_total": 9880.0,
+        "scope_note": "人均预算 ¥4,940.00 × 2 人 = 全团上限 ¥9,880.00",
+        "included_categories": [
+          "tickets",
+          "lodging",
+          "meals",
+          "local_transport",
+          "intercity"
+        ],
+        "included_total": 9863.48,
+        "excluded_total": 0.0,
+        "all_total": 9863.48,
+        "per_person_included": 4931.74,
+        "per_person_all": 4931.74,
+        "remaining": 16.52,
+        "shortfall": 0.0,
+        "budget_ok": true,
+        "categories": [
+          {
+            "id": "tickets",
+            "label": "景点门票",
+            "amount": 620.0,
+            "included": true,
+            "included_amount": 620.0
+          },
+          {
+            "id": "lodging",
+            "label": "住宿",
+            "amount": 3900.0,
+            "included": true,
+            "included_amount": 3900.0
+          },
+          {
+            "id": "meals",
+            "label": "餐饮",
+            "amount": 2700.0,
+            "included": true,
+            "included_amount": 2700.0
+          },
+          {
+            "id": "local_transport",
+            "label": "市内交通",
+            "amount": 683.48,
+            "included": true,
+            "included_amount": 683.48
+          },
+          {
+            "id": "intercity",
+            "label": "城际交通",
+            "amount": 1960.0,
+            "included": true,
+            "included_amount": 1960.0
+          }
+        ],
+        "lines": [
+          {
+            "id": "ticket_bangchui_island_3",
+            "category": "tickets",
+            "label": "棒棰岛景区门票",
+            "quantity": 2,
+            "unit_amount": 20.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 40.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_bangchui",
+            "formula": "2 人 × ¥20.00/人 × 1 次",
+            "note": [
+              "景区大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_binhai_road_8",
+            "category": "tickets",
+            "label": "滨海路（中段）门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_binhai_road",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "公共步道"
+            ]
+          },
+          {
+            "id": "ticket_dalian_museum_5",
+            "category": "tickets",
+            "label": "大连博物馆门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_dalian_museum",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "基本陈列"
+            ]
+          },
+          {
+            "id": "ticket_donggang_7",
+            "category": "tickets",
+            "label": "东港音乐喷泉广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_donggang",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "ticket_jinshitan_geopark_4",
+            "category": "tickets",
+            "label": "金石滩滨海国家地质公园门票",
+            "quantity": 2,
+            "unit_amount": 70.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 140.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_jinshitan",
+            "formula": "2 人 × ¥70.00/人 × 1 次",
+            "note": [
+              "核心景区门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_laohutan_2",
+            "category": "tickets",
+            "label": "老虎滩海洋公园门票",
+            "quantity": 2,
+            "unit_amount": 220.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 440.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_laohutan",
+            "formula": "2 人 × ¥220.00/人 × 1 次",
+            "note": [
+              "公园大门票（教学样例）"
+            ]
+          },
+          {
+            "id": "ticket_russo_street_6",
+            "category": "tickets",
+            "label": "俄罗斯风情街门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_russo",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "街区公共区域"
+            ]
+          },
+          {
+            "id": "ticket_xinghai_square_1",
+            "category": "tickets",
+            "label": "星海广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_xinghai",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "ticket_xinghai_square_9",
+            "category": "tickets",
+            "label": "星海广场门票",
+            "quantity": 2,
+            "unit_amount": 0.0,
+            "unit": "per_person",
+            "charge": "per_visit",
+            "amount": 0.0,
+            "included": true,
+            "status": "verified",
+            "source_id": "src_xinghai",
+            "formula": "2 人 × ¥0.00/人 × 1 次",
+            "note": [
+              "广场公共区域"
+            ]
+          },
+          {
+            "id": "lodging",
+            "category": "lodging",
+            "label": "星海广场海景酒店（样例）（1 间 × 5 晚）",
+            "quantity": 5,
+            "unit_amount": 780.0,
+            "unit": "per_room_per_night",
+            "charge": "per_night",
+            "amount": 3900.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_hotel_sample",
+            "formula": "1 间 × 5 晚 × ¥780.00/间/晚",
+            "note": "含早餐"
+          },
+          {
+            "id": "meal_dinner",
+            "category": "meals",
+            "label": "晚餐估算（品质体验）",
+            "quantity": 10,
+            "unit_amount": 150.0,
+            "unit": "per_person_per_meal",
+            "charge": "per_meal",
+            "amount": 1500.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_dining_sample",
+            "formula": "2 人 × 5 餐 × ¥150.00/人/餐",
+            "note": "不锁定餐厅，不含酒水"
+          },
+          {
+            "id": "meal_lunch",
+            "category": "meals",
+            "label": "午餐估算（品质体验）",
+            "quantity": 12,
+            "unit_amount": 100.0,
+            "unit": "per_person_per_meal",
+            "charge": "per_meal",
+            "amount": 1200.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_dining_sample",
+            "formula": "2 人 × 6 餐 × ¥100.00/人/餐",
+            "note": "不锁定餐厅，不含酒水"
+          },
+          {
+            "id": "transit_taxi",
+            "category": "local_transport",
+            "label": "市内交通 · 打车（16 段）",
+            "quantity": 16,
+            "unit_amount": 42.72,
+            "unit": "per_group",
+            "charge": "per_ride",
+            "amount": 683.48,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_transport_estimate",
+            "formula": "16 段合计，按人数/车次与距离估算",
+            "note": "共约 740 分钟",
+            "details": [
+              {
+                "from": "大连北站",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 55,
+                "amount": 50.63
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "星海广场",
+                "minutes": 10,
+                "amount": 10.8
+              },
+              {
+                "from": "星海广场",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 10,
+                "amount": 10.8
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "老虎滩海洋公园",
+                "minutes": 35,
+                "amount": 33.66
+              },
+              {
+                "from": "老虎滩海洋公园",
+                "to": "棒棰岛景区",
+                "minutes": 25,
+                "amount": 21.13
+              },
+              {
+                "from": "棒棰岛景区",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 50,
+                "amount": 44.11
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "金石滩滨海国家地质公园",
+                "minutes": 155,
+                "amount": 142.95
+              },
+              {
+                "from": "金石滩滨海国家地质公园",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 155,
+                "amount": 142.95
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "大连博物馆",
+                "minutes": 25,
+                "amount": 24.18
+              },
+              {
+                "from": "大连博物馆",
+                "to": "俄罗斯风情街",
+                "minutes": 20,
+                "amount": 16.86
+              },
+              {
+                "from": "俄罗斯风情街",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 30,
+                "amount": 29.02
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "东港音乐喷泉广场",
+                "minutes": 40,
+                "amount": 37.24
+              },
+              {
+                "from": "东港音乐喷泉广场",
+                "to": "滨海路（中段）",
+                "minutes": 35,
+                "amount": 30.23
+              },
+              {
+                "from": "滨海路（中段）",
+                "to": "星海广场海景酒店（样例）",
+                "minutes": 30,
+                "amount": 26.99
+              },
+              {
+                "from": "星海广场海景酒店（样例）",
+                "to": "星海广场",
+                "minutes": 10,
+                "amount": 10.8
+              },
+              {
+                "from": "星海广场",
+                "to": "大连北站",
+                "minutes": 55,
+                "amount": 51.13
+              }
+            ]
+          },
+          {
+            "id": "intercity",
+            "category": "intercity",
+            "label": "城际往返 · 北京 → 大连",
+            "quantity": 2,
+            "unit_amount": 980.0,
+            "unit": "per_person",
+            "charge": "round_trip",
+            "amount": 1960.0,
+            "included": true,
+            "status": "estimated",
+            "source_id": "src_intercity_sample",
+            "formula": "2 人 × ¥980.00/人（往返）",
+            "note": "大连北站"
+          }
+        ],
+        "rooms": 1,
+        "nights": 5,
+        "meal_counts": {
+          "lunch": 6,
+          "dinner": 5,
+          "breakfast": 0
+        },
+        "note": "只把用户勾选的费用类别计入预算合计；未勾选类别仍列出，便于看清总花费。"
+      },
+      "validation": {
+        "ok": true,
+        "status": "pass",
+        "status_label": "全部通过",
+        "error_count": 0,
+        "warning_count": 0,
+        "issues": [
+          {
+            "code": "pending_info",
+            "level": "info",
+            "level_label": "提示",
+            "message": "有 10 条信息需要在出行前确认。",
+            "field": "pending",
+            "suggestion": "可在方案页的“待确认”区域查看。"
+          }
+        ],
+        "checks": [
+          {
+            "id": "request_request_required",
+            "label": "关键条件",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "日期、人数、出发地、预算、偏好与限制均已提供。"
+          },
+          {
+            "id": "request_request_dates",
+            "label": "日期范围",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "2026-11-21 至 2026-11-26，共 6 天。"
+          },
+          {
+            "id": "request_request_travelers",
+            "label": "人数范围",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "2 人。"
+          },
+          {
+            "id": "request_request_budget",
+            "label": "预算口径",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "人均预算 ¥4,940，包含 5 类费用。"
+          },
+          {
+            "id": "request_request_preferences",
+            "label": "偏好与档位",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "节奏、住宿、餐饮与交通档位有效。"
+          },
+          {
+            "id": "request_request_origin",
+            "label": "出发地",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "北京，城际往返约 ¥980/人。"
+          },
+          {
+            "id": "request_request_pois",
+            "label": "必去与避开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "必去 7 个，避开 1 个，闭馆/不可用 0 个。"
+          },
+          {
+            "id": "request_request_logistics",
+            "label": "到达与离开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "到达 09:30，离开 18:00。"
+          },
+          {
+            "id": "request_request_must_availability",
+            "label": "必去可达性",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有必去景点在行程日期内至少有一天可安排。"
+          },
+          {
+            "id": "plan_schema",
+            "label": "方案结构",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "共 6 天，每天均有具体安排。"
+          },
+          {
+            "id": "plan_dates",
+            "label": "日期对应",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "行程日期与请求逐日一致。"
+          },
+          {
+            "id": "plan_time",
+            "label": "时间先后",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有安排首尾相接，没有时间重叠。"
+          },
+          {
+            "id": "plan_opening",
+            "label": "开放时间",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有景点都在开放时段内，且未超过最后入场时间。"
+          },
+          {
+            "id": "plan_transit",
+            "label": "交通衔接",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "景点之间及往返住宿/车站均有交通段，耗时满足估算。"
+          },
+          {
+            "id": "plan_logistics",
+            "label": "到达与离开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "第一天从到达时刻开始，最后一天预留了返程进站缓冲。"
+          },
+          {
+            "id": "plan_constraints",
+            "label": "必去与避开",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "必去 7 个全部在行程中，避开与闭馆景点未出现。"
+          },
+          {
+            "id": "plan_pace",
+            "label": "每日节奏",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "每天景点数量符合所选节奏。"
+          },
+          {
+            "id": "plan_budget",
+            "label": "预算口径",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "纳入预算 ¥9,863.48 / 上限 ¥9,880.00，剩余 ¥16.52。"
+          },
+          {
+            "id": "plan_sources",
+            "label": "数据来源与时效",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "所有景点都有来源记录，行程日期在数据适用期内。"
+          },
+          {
+            "id": "plan_final",
+            "label": "综合结论",
+            "status": "pass",
+            "status_label": "通过",
+            "detail": "预算、时间、开放、交通、必去/避开与数据时效全部通过。"
+          }
+        ],
+        "unmet": [],
+        "pending": [
+          "星海广场：海边音乐喷泉是否开放以当日公告为准",
+          "老虎滩海洋公园：门票价格与场馆开放情况需出行前在官方渠道确认",
+          "老虎滩海洋公园：旺季建议提前预约",
+          "棒棰岛景区：预约方式、临时交通管制与开放范围需确认",
+          "金石滩滨海国家地质公园：景区内交通、联票与季节性票价需确认",
+          "大连博物馆：预约要求与临展安排需确认",
+          "俄罗斯风情街：街区店铺营业时间各自不同",
+          "东港音乐喷泉广场：音乐喷泉仅在特定季节和时段开放，需当日确认",
+          "滨海路（中段）：部分路段可能因天气、施工或交通管制临时关闭",
+          "星海广场海景酒店（样例）：正面海景房数量有限，周末价格可能上浮"
+        ]
+      },
+      "ok": true,
+      "status": "draft",
+      "assumptions": [
+        "按 2 人出行、打车优先估算市内交通，具体金额由本地数据计算。",
+        "酒店为星海广场海景酒店（样例），首尾两天就近安排星海广场。",
+        "金石滩当天往返市区，安排为单独一天以控制节奏。",
+        "餐饮按品质体验预估，具体餐厅出行前再确认。",
+        "AI 只提议景点顺序；门票、住宿、餐饮、交通费用和具体时刻由 Python 根据本地数据计算。",
+        "餐饮按每日午餐/晚餐估算，不锁定具体餐厅；早餐默认由酒店包含。"
+      ],
+      "pending": [
+        "老虎滩海洋公园、棒棰岛景区、金石滩地质公园的冬季开放时间和是否需要预约，请出行前在官方渠道确认。",
+        "大连博物馆、自然博物馆等免费场馆的预约要求和周一闭馆规则，请出行前确认。",
+        "东港音乐喷泉为季节性开放，11 月下旬是否开放请出行前确认。",
+        "11 月下旬大连海风较冷，海边散步请备好防风保暖衣物。",
+        "往返城际交通班次和票价请以购票平台实时信息为准。",
+        "星海广场：海边音乐喷泉是否开放以当日公告为准",
+        "老虎滩海洋公园：门票价格与场馆开放情况需出行前在官方渠道确认",
+        "老虎滩海洋公园：旺季建议提前预约",
+        "棒棰岛景区：预约方式、临时交通管制与开放范围需确认",
+        "金石滩滨海国家地质公园：景区内交通、联票与季节性票价需确认",
+        "大连博物馆：预约要求与临展安排需确认",
+        "俄罗斯风情街：街区店铺营业时间各自不同",
+        "东港音乐喷泉广场：音乐喷泉仅在特定季节和时段开放，需当日确认",
+        "滨海路（中段）：部分路段可能因天气、施工或交通管制临时关闭",
+        "星海广场海景酒店（样例）：正面海景房数量有限，周末价格可能上浮",
+        "所有价格、开放时间、交通耗时与房态均为教学样例，不是实时数据。"
+      ],
+      "change_summary": "提高预算到 ¥4,940",
+      "adjustment_notice": "",
+      "change_log": [],
+      "repair_notes": [],
+      "created_at": "2026-11-16T12:58:34+08:00",
+      "data_as_of": "2026-10-01"
+    }
+  ]
+}
