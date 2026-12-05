@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-01",
+  "valid_until": "2027-04-30",
+  "notice": "来源清单用于课程项目说明。列表中的官方入口仅说明资料归属与复核渠道；具体数值仍是教学整理或参数估算，未联网实时核验。",
+  "sources": [
+    {
+      "id": "src_xinghai",
+      "name": "大连市人民政府门户网站（官方信息入口）",
+      "type": "official_portal",
+      "url": "https://www.dl.gov.cn/",
+      "subject": "星海广场公共区域",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "verified",
+      "note": "免费、全天开放为教学样例中的稳定信息；喷泉时段属于待确认项。"
+    },
+    {
+      "id": "src_laohutan",
+      "name": "大连市文化和旅游局公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://wlj.dl.gov.cn/",
+      "subject": "老虎滩海洋公园",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "门票和开放时间为教学样例，出行前需在景区官方渠道确认。"
+    },
+    {
+      "id": "src_bangchui",
+      "name": "大连市文化和旅游局公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://wlj.dl.gov.cn/",
+      "subject": "棒棰岛景区",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "预约、临时交通管制和开放范围需要出行前确认。"
+    },
+    {
+      "id": "src_forest_zoo",
+      "name": "大连市文化和旅游局公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://wlj.dl.gov.cn/",
+      "subject": "大连森林动物园",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "大门票为教学估算，园内交通和二次消费未计入。"
+    },
+    {
+      "id": "src_natural_history",
+      "name": "大连自然博物馆公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://www.dl.gov.cn/",
+      "subject": "大连自然博物馆",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "verified",
+      "note": "免费和周一闭馆为教学样例中的稳定信息；预约规则需确认。"
+    },
+    {
+      "id": "src_dalian_museum",
+      "name": "大连博物馆公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://www.dl.gov.cn/",
+      "subject": "大连博物馆",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "verified",
+      "note": "免费和周一闭馆为教学样例中的稳定信息；临展与预约需确认。"
+    },
+    {
+      "id": "src_donggang",
+      "name": "大连市人民政府门户网站（官方信息入口）",
+      "type": "official_portal",
+      "url": "https://www.dl.gov.cn/",
+      "subject": "东港音乐喷泉广场",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "verified",
+      "note": "公共广场可进入；音乐喷泉时段具有季节性，属于待确认项。"
+    },
+    {
+      "id": "src_russo",
+      "name": "大连市人民政府门户网站（官方信息入口）",
+      "type": "official_portal",
+      "url": "https://www.dl.gov.cn/",
+      "subject": "俄罗斯风情街",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "verified",
+      "note": "街区公共区域可进入，店铺营业时间各自不同。"
+    },
+    {
+      "id": "src_lvshun",
+      "name": "大连市文化和旅游局公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://wlj.dl.gov.cn/",
+      "subject": "旅顺博物馆",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "verified",
+      "note": "免费与周一闭馆为教学样例中的稳定信息；预约和往返时间需确认。"
+    },
+    {
+      "id": "src_jinshitan",
+      "name": "大连市文化和旅游局公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://wlj.dl.gov.cn/",
+      "subject": "金石滩滨海国家地质公园",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "核心景区门票为教学估算，联票与景区交通未计入。"
+    },
+    {
+      "id": "src_transport_estimate",
+      "name": "高德地图路径规划（教学估算）",
+      "type": "map_estimate",
+      "url": "https://www.amap.com/",
+      "subject": "市内交通耗时与票价",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "按直线距离、绕行系数、平均速度和简化票价参数计算；不是实时路况或实时票价。"
+    },
+    {
+      "id": "src_hotel_sample",
+      "name": "课程教学样例（虚拟酒店）",
+      "type": "teaching_sample",
+      "url": null,
+      "subject": "住宿价格与房型",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "酒店名称、价格、设施图片与评价均为课程虚拟样例，不对应真实可预订房源或真实住客反馈。"
+    },
+    {
+      "id": "src_dining_sample",
+      "name": "课程教学样例（餐饮估算）",
+      "type": "teaching_sample",
+      "url": null,
+      "subject": "餐饮人均消费",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "按餐次和档位估算，不锁定餐厅，不含酒水。"
+    },
+    {
+      "id": "src_intercity_sample",
+      "name": "中国铁路 12306（查询入口）",
+      "type": "official_portal",
+      "url": "https://www.12306.cn/",
+      "subject": "铁路城际往返费用与耗时",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "按高铁二等座往返教学估算，不代表实际车次、余票或票价；市内接驳另计。"
+    },
+    {
+      "id": "src_flight_sample",
+      "name": "中国民用航空局（官方信息入口）",
+      "type": "official_portal",
+      "url": "https://www.caac.gov.cn/",
+      "subject": "城际航空往返费用与耗时",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "按经济舱往返教学估算，不代表实际航班、余票或票价；机场接驳另计。"
+    },
+    {
+      "id": "src_sunasia",
+      "name": "大连市文化和旅游局公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://wlj.dl.gov.cn/",
+      "subject": "大连圣亚海洋世界",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "门票、表演与开放时间为教学样例，出行前需在景区官方渠道确认。"
+    },
+    {
+      "id": "src_shell_museum",
+      "name": "大连市文化和旅游局公开信息（教学整理）",
+      "type": "official_portal",
+      "url": "https://wlj.dl.gov.cn/",
+      "subject": "大连贝壳博物馆",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "estimated",
+      "note": "门票与周一闭馆为教学样例，需确认预约与临展安排。"
+    },
+    {
+      "id": "src_binhai_road",
+      "name": "大连市人民政府门户网站（官方信息入口）",
+      "type": "official_portal",
+      "url": "https://www.dl.gov.cn/",
+      "subject": "滨海路公共步道",
+      "compiled_on": "2026-10-01",
+      "valid_until": "2027-04-30",
+      "verification": "verified",
+      "note": "公共步道免费开放为教学样例中的稳定信息；天气与交通管制需当日确认。"
+    },
+    {
+      "id": "src_serpapi",
+      "name": "SerpApi · Google Hotels",
+      "type": "live_api",
+      "url": "https://serpapi.com/google-hotels-api",
+      "subject": "实时酒店价格、评分与图片",
+      "compiled_on": "2026-11-23",
+      "valid_until": "2027-12-31",
+      "verification": "live",
+      "note": "仅在配置 SERPAPI_KEY 后调用；价格为 Google Hotels 查询结果，可能为税前价，图片版权归原酒店/来源，需保留来源链接。"
+    },
+    {
+      "id": "src_open_meteo",
+      "name": "Open-Meteo",
+      "type": "weather_api",
+      "url": "https://open-meteo.com/",
+      "subject": "大连市区天气预报",
+      "compiled_on": "2026-11-30",
+      "valid_until": "2027-12-31",
+      "verification": "live",
+      "note": "仅用于行程页天气提示；预报会变化，超出预报范围时不展示，不作为行程可行性唯一依据。"
+    },
+    {
+      "id": "src_wikimedia",
+      "name": "Wikimedia Commons",
+      "type": "media",
+      "url": "https://commons.wikimedia.org/",
+      "subject": "景点实景图片",
+      "compiled_on": "2026-11-30",
+      "valid_until": "2027-12-31",
+      "verification": "verified",
+      "note": "景点图片来自 Wikimedia Commons 文件页；授权与署名要求以各文件页为准，应用内保留原图链接。"
+    }
+  ]
+}

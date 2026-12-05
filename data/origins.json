@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-01",
+  "valid_until": "2027-04-30",
+  "notice": "覆盖 4 个直辖市与 27 个省会/首府（另保留大连本地），共 31 个外地出发地。城际交通为往返人均费用的教学估算，不代表实际车次、航班、余票或票价；港澳台暂未纳入。",
+  "coverage": {
+    "municipalities": 4,
+    "provincial_capitals_and_autonomous_region_capitals": 27,
+    "local": 1,
+    "total": 32,
+    "excluded": [
+      "香港特别行政区",
+      "澳门特别行政区",
+      "台湾省"
+    ]
+  },
+  "origins": [
+    {
+      "id": "dalian_local",
+      "name": "大连本地",
+      "region": "辽宁省大连市",
+      "kind": "本地",
+      "is_local": true,
+      "gateway_node": null,
+      "gateway_name": "市区住处",
+      "one_way_minutes": 0,
+      "round_trip": {
+        "amount": 0,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "verified",
+      "source_id": "src_intercity_sample",
+      "note": "本地出发，不计算城际交通；行程从所选住宿开始。",
+      "sort_order": 0
+    },
+    {
+      "id": "beijing",
+      "name": "北京",
+      "region": "北京市",
+      "kind": "直辖市",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 300,
+      "round_trip": {
+        "amount": 980,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 1
+    },
+    {
+      "id": "tianjin",
+      "name": "天津",
+      "region": "天津市",
+      "kind": "直辖市",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 270,
+      "round_trip": {
+        "amount": 860,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 2
+    },
+    {
+      "id": "shanghai",
+      "name": "上海",
+      "region": "上海市",
+      "kind": "直辖市",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 135,
+      "round_trip": {
+        "amount": 1500,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 3
+    },
+    {
+      "id": "chongqing",
+      "name": "重庆",
+      "region": "重庆市",
+      "kind": "直辖市",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 180,
+      "round_trip": {
+        "amount": 1800,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 4
+    },
+    {
+      "id": "shijiazhuang",
+      "name": "石家庄",
+      "region": "河北省石家庄市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 360,
+      "round_trip": {
+        "amount": 1050,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 5
+    },
+    {
+      "id": "taiyuan",
+      "name": "太原",
+      "region": "山西省太原市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 420,
+      "round_trip": {
+        "amount": 1200,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 6
+    },
+    {
+      "id": "hohhot",
+      "name": "呼和浩特",
+      "region": "内蒙古自治区呼和浩特市",
+      "kind": "首府",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 480,
+      "round_trip": {
+        "amount": 1250,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 7
+    },
+    {
+      "id": "shenyang",
+      "name": "沈阳",
+      "region": "辽宁省沈阳市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 125,
+      "round_trip": {
+        "amount": 360,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 8
+    },
+    {
+      "id": "changchun",
+      "name": "长春",
+      "region": "吉林省长春市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 210,
+      "round_trip": {
+        "amount": 560,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 9
+    },
+    {
+      "id": "harbin",
+      "name": "哈尔滨",
+      "region": "黑龙江省哈尔滨市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 300,
+      "round_trip": {
+        "amount": 760,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 10
+    },
+    {
+      "id": "nanjing",
+      "name": "南京",
+      "region": "江苏省南京市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 240,
+      "round_trip": {
+        "amount": 1300,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 11
+    },
+    {
+      "id": "hangzhou",
+      "name": "杭州",
+      "region": "浙江省杭州市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 150,
+      "round_trip": {
+        "amount": 1400,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 12
+    },
+    {
+      "id": "hefei",
+      "name": "合肥",
+      "region": "安徽省合肥市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 300,
+      "round_trip": {
+        "amount": 1250,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 13
+    },
+    {
+      "id": "fuzhou",
+      "name": "福州",
+      "region": "福建省福州市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 180,
+      "round_trip": {
+        "amount": 1700,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 14
+    },
+    {
+      "id": "nanchang",
+      "name": "南昌",
+      "region": "江西省南昌市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 300,
+      "round_trip": {
+        "amount": 1500,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 15
+    },
+    {
+      "id": "jinan",
+      "name": "济南",
+      "region": "山东省济南市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 270,
+      "round_trip": {
+        "amount": 900,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 16
+    },
+    {
+      "id": "zhengzhou",
+      "name": "郑州",
+      "region": "河南省郑州市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_north",
+      "gateway_name": "大连北站",
+      "one_way_minutes": 360,
+      "round_trip": {
+        "amount": 1100,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_intercity_sample",
+      "note": "按高铁二等座往返教学估算，不含市内两端接驳与抢票成本。",
+      "sort_order": 17
+    },
+    {
+      "id": "wuhan",
+      "name": "武汉",
+      "region": "湖北省武汉市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 300,
+      "round_trip": {
+        "amount": 1400,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 18
+    },
+    {
+      "id": "changsha",
+      "name": "长沙",
+      "region": "湖南省长沙市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 240,
+      "round_trip": {
+        "amount": 1600,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 19
+    },
+    {
+      "id": "guangzhou",
+      "name": "广州",
+      "region": "广东省广州市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 210,
+      "round_trip": {
+        "amount": 2100,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 20
+    },
+    {
+      "id": "nanning",
+      "name": "南宁",
+      "region": "广西壮族自治区南宁市",
+      "kind": "首府",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 240,
+      "round_trip": {
+        "amount": 2200,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 21
+    },
+    {
+      "id": "haikou",
+      "name": "海口",
+      "region": "海南省海口市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 210,
+      "round_trip": {
+        "amount": 2300,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 22
+    },
+    {
+      "id": "chengdu",
+      "name": "成都",
+      "region": "四川省成都市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 210,
+      "round_trip": {
+        "amount": 1900,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 23
+    },
+    {
+      "id": "guiyang",
+      "name": "贵阳",
+      "region": "贵州省贵阳市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 240,
+      "round_trip": {
+        "amount": 2000,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 24
+    },
+    {
+      "id": "kunming",
+      "name": "昆明",
+      "region": "云南省昆明市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 240,
+      "round_trip": {
+        "amount": 2200,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 25
+    },
+    {
+      "id": "lhasa",
+      "name": "拉萨",
+      "region": "西藏自治区拉萨市",
+      "kind": "首府",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 300,
+      "round_trip": {
+        "amount": 2800,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 26
+    },
+    {
+      "id": "xian",
+      "name": "西安",
+      "region": "陕西省西安市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 240,
+      "round_trip": {
+        "amount": 1500,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 27
+    },
+    {
+      "id": "lanzhou",
+      "name": "兰州",
+      "region": "甘肃省兰州市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 210,
+      "round_trip": {
+        "amount": 1900,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 28
+    },
+    {
+      "id": "xining",
+      "name": "西宁",
+      "region": "青海省西宁市",
+      "kind": "省会",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 240,
+      "round_trip": {
+        "amount": 2100,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 29
+    },
+    {
+      "id": "yinchuan",
+      "name": "银川",
+      "region": "宁夏回族自治区银川市",
+      "kind": "首府",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 240,
+      "round_trip": {
+        "amount": 1800,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 30
+    },
+    {
+      "id": "urumqi",
+      "name": "乌鲁木齐",
+      "region": "新疆维吾尔自治区乌鲁木齐市",
+      "kind": "首府",
+      "is_local": false,
+      "gateway_node": "dalian_airport",
+      "gateway_name": "大连周水子国际机场",
+      "one_way_minutes": 300,
+      "round_trip": {
+        "amount": 2800,
+        "unit": "per_person",
+        "charge": "round_trip"
+      },
+      "verification": "estimated",
+      "source_id": "src_flight_sample",
+      "note": "按经济舱往返教学估算，不含机建燃油、行李与机场接驳。",
+      "sort_order": 31
+    }
+  ]
+}

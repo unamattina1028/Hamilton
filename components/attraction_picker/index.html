@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root {
+    --ink:#17333a; --muted:#60767b; --teal:#0f6b68; --teal-dark:#0a4e4c;
+    --paper:#fffdf8; --line:#d8e6df; --soft:#f5faf7; --coral:#e47157;
+  }
+  * { box-sizing:border-box; }
+  html, body { margin:0; padding:0; background:transparent; font-family:"Microsoft YaHei","PingFang SC",sans-serif; color:var(--ink); }
+  #app { width:100%; padding:2px 0 4px; }
+  .label { font-size:12px; font-weight:700; color:#345156; margin:0 0 6px 2px; }
+  .control {
+    width:100%; min-height:44px; border:1px solid var(--line); background:var(--paper);
+    border-radius:12px; padding:7px 10px; display:flex; align-items:center; gap:6px; flex-wrap:wrap;
+    cursor:pointer; transition:border-color .15s, box-shadow .15s; user-select:none;
+  }
+  .control:hover { border-color:#a9cfc4; }
+  .control.open { border-color:var(--teal); box-shadow:0 0 0 3px rgba(15,107,104,.12); }
+  .placeholder { color:#8a9b9d; font-size:13px; padding:3px 2px; }
+  .tag {
+    display:inline-flex; align-items:center; gap:4px; max-width:100%;
+    background:#eaf6f0; border:1px solid #cfe8da; color:#155c56;
+    border-radius:9px; padding:3px 7px; font-size:12px; line-height:1.3;
+  }
+  .tag button { border:0; background:transparent; color:#4b7c76; cursor:pointer; padding:0 0 0 2px; font-size:14px; line-height:1; }
+  .arrow { margin-left:auto; color:#728b88; font-size:12px; }
+  .panel {
+    margin-top:7px; background:var(--paper); border:1px solid var(--line);
+    border-radius:14px; box-shadow:0 14px 30px rgba(24,65,60,.12); overflow:hidden;
+  }
+  .tools { display:flex; gap:6px; padding:8px 9px; border-bottom:1px solid #edf3ef; background:#fbfdf9; }
+  .tools input {
+    flex:1; min-width:0; border:1px solid #dce8e1; background:#fff; border-radius:8px;
+    padding:7px 9px; font-size:12px; color:var(--ink); outline:none;
+  }
+  .tools input:focus { border-color:#8dc5b5; }
+  .tools button {
+    border:1px solid #d8e7df; background:#fff; color:#42615f; border-radius:8px;
+    padding:6px 8px; font-size:11px; cursor:pointer; white-space:nowrap;
+  }
+  .tools button:hover { background:#f0f8f3; }
+  .list { max-height:250px; overflow:auto; padding:3px 0; }
+  .row { display:flex; align-items:center; gap:8px; padding:7px 10px; border-bottom:1px solid #f1f5f2; }
+  .row:last-child { border-bottom:0; }
+  .row:hover { background:#f8fcf9; }
+  .row input[type=checkbox] { accent-color:var(--teal); width:15px; height:15px; flex:0 0 auto; }
+  .name { flex:1; min-width:0; font-size:12.5px; line-height:1.35; }
+  .name .sub { color:#7b8f8f; font-size:10.5px; margin-left:4px; }
+  .details {
+    border:1px solid #cfe4da; background:#f5fbf7; color:#14605a; border-radius:8px;
+    font-size:11px; padding:4px 7px; cursor:pointer; white-space:nowrap; flex:0 0 auto;
+  }
+  .details:hover { background:#e6f5ec; border-color:#9bcfbd; }
+  .empty { padding:16px 12px; color:#8a9b9d; font-size:12px; text-align:center; }
+  .detail {
+    margin-top:7px; border:1px solid #d5e7de; background:var(--paper);
+    border-radius:14px; padding:10px; box-shadow:0 10px 24px rgba(24,65,60,.10);
+  }
+  .detail-head { display:flex; align-items:center; gap:8px; }
+  .detail-head h3 { margin:0; font-size:15px; flex:1; }
+  .back { border:1px solid #d7e5dd; background:#fff; color:#4e6b67; border-radius:8px; font-size:11px; padding:4px 7px; cursor:pointer; }
+  .detail-body { display:flex; flex-direction:column; gap:8px; margin-top:8px; }
+  .photo-link { display:block; width:100%; }
+  .photo-wrap { position:relative; width:100%; }
+  .photo { width:100%; height:210px; object-fit:cover; border-radius:10px; border:1px solid #e0ebe4; background:#eaf3f0; display:block; cursor:zoom-in; }
+  .photo-nav {
+    position:absolute; top:50%; transform:translateY(-50%); z-index:2;
+    width:30px; height:30px; border-radius:50%; border:1px solid rgba(255,255,255,.8);
+    background:rgba(15,53,55,.68); color:#fff; font-size:18px; line-height:1;
+    display:flex; align-items:center; justify-content:center; cursor:pointer;
+    backdrop-filter:blur(3px);
+  }
+  .photo-nav:hover { background:rgba(15,107,104,.9); }
+  .photo-nav.prev { left:8px; } .photo-nav.next { right:8px; }
+  .photo-count {
+    position:absolute; right:8px; bottom:8px; background:rgba(15,53,55,.72); color:#fff;
+    border-radius:99px; padding:2px 7px; font-size:9.5px;
+  }
+  .detail-copy { flex:1; min-width:0; font-size:11.5px; line-height:1.65; color:#4d6768; }
+  .photo-hint { color:#8a9b9d; font-size:10px; margin-top:2px; }
+  .detail-copy b { color:var(--ink); }
+  .badges { display:flex; gap:4px; flex-wrap:wrap; margin:4px 0; }
+  .badge { border:1px solid #d4e9df; background:#eff8f2; color:#3f7167; border-radius:99px; padding:2px 6px; font-size:10px; }
+  .credit { color:#8a9b9d; font-size:10px; margin-top:5px; }
+  .credit a { color:#4c8580; text-decoration:none; }
+  .pending { background:#fff8e8; border-left:3px solid #d9a356; border-radius:0 7px 7px 0; padding:5px 7px; font-size:10.5px; color:#7d5b2a; margin-top:5px; }
+  @media (max-width:520px) { .photo { height:170px; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+(() => {
+  const ROOT = document.getElementById("app");
+  let args = { options: [], selected: [], label: "景点" };
+  let selected = new Set();
+  let open = false;
+  let detailId = null;
+  let imageIndex = 0;
+  let query = "";
+  let ready = false;
+  let dirty = false;
+
+  function post(type, payload) {
+    window.parent.postMessage({ isStreamlitMessage: true, type, ...payload }, "*");
+  }
+  function setValue() {
+    post("streamlit:setComponentValue", { value: [...selected] });
+  }
+  function setHeight() {
+    requestAnimationFrame(() => {
+      const h = Math.max(48, ROOT.getBoundingClientRect().height + 8);
+      post("streamlit:setFrameHeight", { height: Math.ceil(h) });
+      try {
+        if (window.frameElement) window.frameElement.style.height = Math.ceil(h) + "px";
+      } catch (e) { /* same-origin guard */ }
+    });
+  }
+  function esc(s) {
+    return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+  }
+  function optionById(id) { return args.options.find(o => o.id === id); }
+  function selectedOptions() { return args.options.filter(o => selected.has(o.id)); }
+
+  function render() {
+    const tags = selectedOptions().map(o =>
+      `<span class="tag">${esc(o.name)}<button data-remove="${esc(o.id)}" title="移除">×</button></span>`
+    ).join("");
+    const placeholder = `<span class="placeholder">请选择${esc(args.label || "景点")}…</span>`;
+    const q = query.trim().toLowerCase();
+    const options = args.options.filter(o =>
+      !q || (o.name + " " + (o.district || "") + " " + (o.summary || "")).toLowerCase().includes(q)
+    );
+    const rows = options.map(o => `
+      <div class="row">
+        <input type="checkbox" data-check="${esc(o.id)}" ${selected.has(o.id) ? "checked" : ""} />
+        <div class="name">${esc(o.name)}<span class="sub">${esc(o.district || "")}</span></div>
+        <button class="details" data-detail="${esc(o.id)}">查看详情</button>
+      </div>
+    `).join("") || `<div class="empty">没有匹配的景点</div>`;
+
+    ROOT.innerHTML = `
+      <div class="label">${esc(args.label || "景点")}</div>
+      <div class="control ${open ? "open" : ""}" data-control>
+        ${tags || placeholder}<span class="arrow">${open ? "▲" : "▼"}</span>
+      </div>
+      ${open && !detailId ? `
+        <div class="panel">
+          <div class="tools">
+            <input data-search placeholder="搜索景点或区域" value="${esc(query)}" />
+            <button data-all>全选</button><button data-clear>清空</button><button data-done>完成</button>
+          </div>
+          <div class="list">${rows}</div>
+        </div>` : ""}
+      ${detailId ? renderDetail(optionById(detailId)) : ""}
+    `;
+    bind();
+    setHeight();
+  }
+
+  function renderDetail(o) {
+    if (!o) return "";
+    const images = (o.images && o.images.length)
+      ? o.images
+      : (o.image_url ? [{ image_url: o.image_url, page_url: o.page_url || "", credit: o.credit || "", is_exact: true }] : []);
+    const idx = Math.max(0, Math.min(imageIndex, images.length - 1));
+    const current = images[idx] || {};
+    const canSwitch = images.length > 1;
+    const image = current.image_url
+      ? `<div class="photo-wrap">
+           <a class="photo-link" href="${esc(current.image_url)}" target="_blank" rel="noreferrer" title="点击查看大图">
+             <img class="photo" src="${esc(current.image_url)}" alt="${esc(o.name)}" referrerpolicy="no-referrer" onerror="this.style.display='none'" />
+           </a>
+           ${canSwitch ? `<button class="photo-nav prev" data-prev title="上一张">‹</button>
+                          <button class="photo-nav next" data-next title="下一张">›</button>
+                          <span class="photo-count">${idx + 1} / ${images.length}</span>` : ""}
+         </div>
+         <div class="photo-hint">点击图片可查看大图${canSwitch ? " · 使用左右按钮切换" : ""}</div>
+         ${current.is_exact === false ? `<div class="photo-hint">该图为景点所在区域的资料图，并非景点内部照片。</div>` : ""}`
+      : "";
+    const tags = (o.tags || []).slice(0, 5).map(t => `<span class="badge">${esc(t)}</span>`).join("");
+    return `
+      <div class="detail">
+        <div class="detail-head"><h3>${esc(o.name)}</h3><button class="back" data-back>收起</button></div>
+        <div class="detail-body">
+          ${image}
+          <div class="detail-copy">
+            <div class="badges">${tags}</div>
+            <div>${esc(o.summary || "")}</div>
+            <div style="margin-top:4px;"><b>门票</b> ${esc(o.ticket_label || "—")} · <b>建议</b> ${esc(o.visit_label || "—")}</div>
+            <div><b>最后入场</b> ${esc(o.last_entry || "以景区公告为准")}</div>
+            ${o.pending ? `<div class="pending">${esc(o.pending)}</div>` : ""}
+            <div class="credit">${esc(current.credit || "实景图片来自 Wikimedia Commons")} · <a href="${esc(current.page_url || "#")}" target="_blank" rel="noreferrer">原图与授权信息</a></div>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  function bind() {
+    const control = ROOT.querySelector("[data-control]");
+    if (control) control.onclick = () => {
+      if (open) { setValue(); }
+      open = !open; if (!open) detailId = null; render();
+    };
+    ROOT.querySelectorAll("[data-remove]").forEach(b => b.onclick = e => {
+      e.stopPropagation(); selected.delete(b.dataset.remove); dirty = true; render();
+    });
+    ROOT.querySelectorAll("[data-detail]").forEach(b => b.onclick = e => {
+      e.stopPropagation(); detailId = b.dataset.detail; imageIndex = 0; open = true; render();
+    });
+    const search = ROOT.querySelector("[data-search]");
+    if (search) {
+      search.oninput = e => { query = e.target.value; render(); const el = ROOT.querySelector("[data-search]"); if (el) { el.focus(); el.setSelectionRange(query.length, query.length); } };
+    }
+    const all = ROOT.querySelector("[data-all]");
+    if (all) all.onclick = e => { e.stopPropagation(); selected = new Set(args.options.map(o => o.id)); dirty = true; render(); };
+    const clear = ROOT.querySelector("[data-clear]");
+    if (clear) clear.onclick = e => { e.stopPropagation(); selected.clear(); dirty = true; render(); };
+    const done = ROOT.querySelector("[data-done]");
+    if (done) done.onclick = e => { e.stopPropagation(); setValue(); open = false; detailId = null; render(); };
+    ROOT.querySelectorAll("[data-check]").forEach(cb => cb.onchange = () => {
+      if (cb.checked) selected.add(cb.dataset.check); else selected.delete(cb.dataset.check);
+      dirty = true; render();
+    });
+    const prev = ROOT.querySelector("[data-prev]");
+    if (prev) prev.onclick = e => { e.stopPropagation(); const n = (args.options.find(o => o.id === detailId)?.images || []).length; if (n) imageIndex = (imageIndex - 1 + n) % n; render(); };
+    const next = ROOT.querySelector("[data-next]");
+    if (next) next.onclick = e => { e.stopPropagation(); const n = (args.options.find(o => o.id === detailId)?.images || []).length; if (n) imageIndex = (imageIndex + 1) % n; render(); };
+    const back = ROOT.querySelector("[data-back]");
+    if (back) back.onclick = e => { e.stopPropagation(); detailId = null; imageIndex = 0; render(); };
+  }
+
+  window.addEventListener("message", event => {
+    const data = event.data;
+    if (!data || data.type !== "streamlit:render") return;
+    args = data.args || args;
+    const incoming = Array.isArray(args.selected) ? args.selected : [];
+    if (!dirty || !ready) {
+      selected = new Set(incoming);
+      dirty = false;
+    } else if (incoming.length === selected.size && incoming.every(x => selected.has(x))) {
+      dirty = false;
+    }
+    ready = true;
+    render();
+  });
+
+  post("streamlit:componentReady", { apiVersion: 1 });
+  render();
+})();
+</script>
+</body>
+</html>
