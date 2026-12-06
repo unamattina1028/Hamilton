@@ -34,7 +34,10 @@ from typing import Any
 import streamlit as st
 import pydeck as pdk
 from streamlit.components.v1 import declare_component
-
+st.set_page_config(
+    page_title="行迹 · AI出行规划",
+    page_icon="✈️"
+)
 from AI import (
     DEFAULT_BASE_URL,
     DEFAULT_MODEL,
